@@ -138,5 +138,8 @@
   ],
   "policies_reviewed": "2026-06-30",
   "trustees_url": "https://iecc.edu/node/2770",
-  "web_base": "https://iecc.edu"
+  "web_base": "https://iecc.edu",
+  "descriptions_pending": {
+    "ENG 1207": "New for term 202760; its description isn't in the current CRSM export (202730) yet. Remove this line once it is."
+  }
 }

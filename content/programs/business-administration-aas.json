@@ -12,9 +12,9 @@
       {"course": "ACC 2101"},
       {"course": "BUS 1101"},
       {"course": "DAP 1201"},
-      {"any": ["ENG 1111", "ENG 1212"], "gened": true},
+      {"any": ["ENG 1111", "ENG 1201"], "gened": true},
       {"course": "FYE 1198"},
-      {"any": ["PSY 1101", "PSY 1103"], "gened": true, "diversity": true}
+      {"any": ["BUS 1104", "PSY 1101"], "gened": true, "diversity": true}
     ]},
     {"name": "Second Semester", "items": [
       {"course": "ACC 2102"},

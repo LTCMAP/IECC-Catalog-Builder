@@ -19,7 +19,8 @@ class Finding:
 STANDARD_LABELS = {"PREREQUISITE:", "PREREQUISITES:", "CO-REQUISITE:"}
 
 
-def run_checks(courses: list[Course], meta: dict, prefixes: dict, print_cmp: dict | None) -> list[Finding]:
+def run_checks(courses: list[Course], meta: dict, prefixes: dict, print_cmp: dict | None, pending: dict | None = None) -> list[Finding]:
+    pending = pending or {}
     out: list[Finding] = []
     add = lambda sev, rule, code, msg: out.append(Finding(sev, rule, code, msg))
     codes = {c.code for c in courses}
@@ -36,7 +37,10 @@ def run_checks(courses: list[Course], meta: dict, prefixes: dict, print_cmp: dic
         if not re.fullmatch(r"[A-Z]{3} \d{4}", c.code):
             add("error", "Course code format", c.code, "Course code should be 3 letters, a space, and 4 digits.")
         if not r.get("CRSM_DESCRIPTION", "").strip():
-            add("error", "Missing description", c.code, f"{c.title} has no description.")
+            if c.code in pending:  # new course whose description isn't in this export yet (content/catalog.json)
+                add("info", "Description pending (new course)", c.code, f"{c.title}: {pending[c.code]}")
+            else:
+                add("error", "Missing description", c.code, f"{c.title} has no description.")
         if re.search(r"\b(draft|tbd|placeholder|lorem)\b", c.title + " " + r.get("CRSM_DESCRIPTION", ""), re.I):
             add("error", "Placeholder text", c.code, f"Title or description contains draft/placeholder wording: “{c.title}”.")
         if c.prefix not in prefixes:

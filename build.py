@@ -115,7 +115,8 @@ def main() -> int:
 
     courses, meta = load_export(str(export))
     print(f"Loaded {len(courses)} courses from {export.name}")
-    findings = run_checks(courses, meta, prefixes, print_cmp)
+    _pending = json.loads((content / "catalog.json").read_text(encoding="utf-8")).get("descriptions_pending", {}) if (content / "catalog.json").exists() else {}
+    findings = run_checks(courses, meta, prefixes, print_cmp, _pending)
     findings += [Finding(*t) for t in trustee_findings]
     findings += [Finding(*t) for t in web_findings]
 
