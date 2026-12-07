@@ -1,0 +1,162 @@
+id,section,heading,source,policy,node,url,part,check,matches_web,notes
+mission-vision-values,mission-vision-values,Mission · Vision · Values,web,,236,https://iecc.edu/node/236,accordion:1-2,yes,,This page is Node 236 - Accordions 1 and 2
+student-learning,student-learning,Student Learning,web,,236,https://iecc.edu/node/236,accordion:3,yes,,This is Node 236 Accordion 3
+academic-calendar-2027-2028,academic-calendar,Academic Calendar 2027-2028,web,,1137,https://iecc.edu/node/1137,accordion:Academic Calendar {year},yes,,Calendar will always be found on Node 1137
+board-of-trustees,board,Board of Trustees,web,,2770,https://iecc.edu/node/2770,all,yes,,Node 2770 Will need to figure out how to do the years.
+administration,administration,Administration,web,,237,https://iecc.edu/node/237,all,yes,,Node 237 - but website has “About” rather than Message.
+administration-academic-and-college-leaders,administration,Administration: academic and college leaders,web,,798,https://iecc.edu/node/798,all,yes,,Node 798
+strategic-engagement-plan-council,administration,Strategic Engagement Plan/Council,written,,,,,no,,Written content - not web
+administration-district-officers,administration,Administration: district officers,web,,798,https://iecc.edu/node/798,all,yes,,Node 798
+general-information,general-information,General Information,written,,236,https://iecc.edu/node/236,,no,,"Some of this page is from Node 236, but could likely all just be written content, little changes over the years."
+accreditation,general-information,Accreditation,web,,803,https://iecc.edu/node/803,all,yes,partly,Node 803 (Somewhat)
+nondiscrimination-statement,general-information,Nondiscrimination Statement,written,,,,,no,,Written content; will require a change if statement (italics) changes. Hasn’t changed in quite a while.
+consumer-information-500-33,general-information,Consumer Information (500.33),written,500.33,,,,no,,Written content - webpage differs differs
+freedom-of-information-act-100-37,general-information,Freedom of Information Act (100.37),written,100.37,,,,no,,Written Content - webpage differs
+purpose-of-catalog,general-information,Purpose of Catalog,written,,,,,no,,Written content
+open-admission-policy-500-32,admission,Open Admission Policy (500.32),web,500.32,17,https://iecc.edu/node/17,all; paragraphs:2..-2,yes,partly,Node 17 with the exception of the first paragraph on the webpage and the last (which is the nondiscrimination statement)
+catalog-term-policy-500-36,admission,Catalog Term Policy (500.36),web,500.36,1757,https://iecc.edu/node/1757,all,yes,partly,Node 1757 (except for last sentence on the webpage)
+readmission,admission,Readmission,web,,866,https://iecc.edu/node/866,all,yes,partly,Node 866 - All good except for the web links to the policy that the catalog identifies as App. A
+residency-policy-500-15,admission,Residency Policy (500.15),web,500.15,966,https://iecc.edu/node/966,all,yes,same,Node 966 - entire webpage agrees with this.
+first-year-housing-policy-500-40,admission,First-Year Housing Policy (500.40),web,500.40,2750,https://iecc.edu/node/2750,all; paragraphs:1-2,yes,,This is the first 2 paragraphs of Node 2750
+required-high-school-subject-patterns,admission,Required High School Subject Patterns,web,,871,https://iecc.edu/node/871,all,yes,same,Node 871 - entire webpage is good/agrees.
+credit-for-prior-learning-500-5,admission,Credit for Prior Learning (500.5),web,500.5,893,https://iecc.edu/node/893,all; until:7/1/2022,yes,partly,"Node 893, but only up to the 7/1/2022 note on the web."
+credit-for-prior-learning-procedures-sentence,admission,Credit for Prior Learning: procedures sentence,written,,,,,no,,Written content.
+transfer-credit-policy-500-9,admission,Transfer Credit Policy (500.9),web,500.9,885,https://iecc.edu/node/885,all,yes,partly,"Node 885 with the exception of the Reverse Transfer topic, which differs on the website."
+student-placement-policy-500-13,admission,Student Placement Policy (500.13),web,500.13,865,https://iecc.edu/node/865,body:1,yes,,Node 865 (Body Section 1 ONLY)
+developmental-education,admission,Developmental Education,web,,865,https://iecc.edu/node/865,body:last,yes,,Node 865 - Final Body Section only.
+international-students,admission,International Students,web,,1140,https://iecc.edu/node/1140,body:1,yes,,Node 1140 - Body Section 1 only.
+english-as-a-second-language,admission,English as a Second Language,web,,1146,https://iecc.edu/node/1146,all,yes,,Node 1146
+english-as-a-second-language-esl-testing-sentence,admission,English as a Second Language: ESL testing sentence,written,,,,,no,,Written content
+international-students-health-insurance,admission,International Students: Health Insurance,web,,1140,https://iecc.edu/node/1140,body:last,yes,,Node 1140 - Final Body Section only
+student-enrollment-and-registration-checklist,admission,Student Enrollment and Registration Checklist,written,,2668,https://iecc.edu/node/2668,,no,,Written content and it is also used as a pdf on Node 2668. Could alternately add it to the webpage in some manner and then pull it in from there.
+credit,academic-information,Credit,web,,112,https://iecc.edu/node/112,body:1,yes,,Node 112 - Body Section 1 (General Information)
+dual-credit,academic-information,Dual Credit,written,,,,,no,,Written Content
+grades-and-grading-system-500-35,academic-information,Grades and Grading System (500.35),web,500.35,903,https://iecc.edu/node/903,all,yes,partly,Node 903 - all good except for Pass/Fail Grades and Final Grades which differ due to links on web.
+course-repeat-policy-500-4,academic-information,Course Repeat Policy (500.4),web,500.4,899,https://iecc.edu/node/899,all,yes,same,Node 899 - catalog and web agree
+withdrawal-policy-500-30,academic-information,Withdrawal Policy (500.30),web,500.30,912,https://iecc.edu/node/912,all,yes,partly,Node 912 - Good except as noted for Student-initiate Action...
+withdrawal-policy-official-action-sentence,academic-information,Withdrawal Policy: official action sentence,note,,,,,no,,Website has an additional paragraph (after this paragraph) with a link.
+distance-education,academic-information,Distance Education,web,,76,https://iecc.edu/node/76,all,yes,,Node 76
+distance-education-getting-started-tutorial,academic-information,Distance Education: Getting Started tutorial,web,,919,https://iecc.edu/node/919,all,yes,partly,Node 919 but differs - might be able to duplicate; otherwise Written Content.
+distance-education-availability-sentence,academic-information,Distance Education: availability sentence,written,,,,,no,,Written Content
+online-courses,academic-information,Online Courses,web,,76,https://iecc.edu/node/76,all,yes,,Node 76
+advisement,academic-information,Advisement,web,,59,https://iecc.edu/node/59,body:1,yes,,Node 59 - First Body Section (first column)
+advisement-degree-evaluation-link,academic-information,Advisement: degree evaluation link,note,,,,,no,,This is a link on the web and can’t be in the catalog.
+financial-aid-satisfactory-academic-progress-link,academic-information,Financial Aid Satisfactory Academic Progress link,note,,,,,no,,"This is a link on the web. Could be here too, but would need to be www.iecc.edu/satprog."
+student-attendance-policy-500-41,academic-information,Student Attendance Policy (500.41),web,500.41,1892,https://iecc.edu/node/1892,body:1,yes,,Node 1892 - Body Section 1 only
+term-honors-500-46,academic-information,Term Honors (500.46),web,500.46,908,https://iecc.edu/node/908,all,yes,same,Node 908 - web and catalog are the same
+graduation-requirements-policy-500-38,academic-information,Graduation Requirements Policy (500.38),web,500.38,905,https://iecc.edu/node/905,all,yes,partly,"Node 905, but differences."
+transcript-requests,academic-information,Transcript Requests,web,,909,https://iecc.edu/node/909,all,yes,partly,"Node 909, but different."
+career-agreements,academic-information,CAREER Agreements,web,,315,https://iecc.edu/node/315,all,yes,same,Node 315 - website and catalog the same
+articulation-agreements,academic-information,Articulation Agreements,written,,,,,no,,Written Content
+franklin-university-alliance,academic-information,Franklin University Alliance,written,,,,,no,,Written Content
+persistence-and-degree-completion,academic-information,Persistence and Degree Completion,written,,,,,no,,Written Content - not on the web and not a policy. Always been a mystery.
+educational-guarantee-policies-800-10-800-11,academic-information,Educational Guarantee Policies (800.10 & 800.11),web,800.10,900,https://iecc.edu/node/900,body:1,yes,,Node 900 - Body Section 1
+educational-guarantee-appendix-e-sentence,academic-information,Educational Guarantee: Appendix E sentence,written,,,,,no,,Written Content.
+academic-freedom-policy-800-6,academic-information,Academic Freedom Policy (800.6),web,800.6,894,https://iecc.edu/node/894,all,yes,same,Node 894 - web same as catalog
+academic-integrity-policy-500-25,academic-information,Academic Integrity Policy (500.25),web,500.25,895,https://iecc.edu/node/895,all,yes,,Node 895
+academic-integrity-disciplinary-actions-sentence,academic-information,Academic Integrity: disciplinary actions sentence,web,,895,https://iecc.edu/node/895,all,yes,partly,"Node 895, but differs."
+americans-with-disabilities-act-100-12,student-rights,Americans with Disabilities Act (100.12),written,100.12,1136,https://iecc.edu/node/1136,,no,partly,Written Content. Differs from Node 1136
+nondiscrimination-policy-100-8,student-rights,Nondiscrimination Policy (100.8),policy,100.8,,,,no,,This is policy content and not website.
+family-educational-rights-and-privacy,student-rights,Family Educational Rights and Privacy,web,,872,https://iecc.edu/node/872,all,yes,,"Node 872, but more info on web.,"
+ferpa-complete-policy-sentence,student-rights,FERPA: complete policy sentence,written,,,,,no,,Written Content
+student-religious-observances-policy-500-34,student-rights,Student Religious Observances Policy (500.34),written,500.34,,,,no,,Written content due to the paragraph that HAS to be in the catalog.
+appropriate-use-of-information-technology-resources-policy-2,student-rights,Appropriate Use of Information Technology Resources Policy (200.2),written,200.2,,,,no,,Written Content
+student-email-and-electronic-communications,student-rights,Student Email and Electronic Communications,web,,839,https://iecc.edu/node/839,all,yes,,This is a paragraph from the policy - Node 839.
+campus-safety-and-security,student-rights,Campus Safety and Security,written,,,,,no,,Written Content
+emergency-management-100-24,student-rights,Emergency Management (100.24),written,100.24,,,,no,,Written Content
+iecc-alerts,student-rights,IECC Alerts,written,,,,,no,,Written Content
+weapons-and-concealed-firearms-policy-100-28,student-rights,Weapons and Concealed Firearms Policy (100.28),web,100.28,1086,https://iecc.edu/node/1086,body:1,yes,,Node 1086 Body Section 1.
+weapons-appendix-h-sentence,student-rights,Weapons: Appendix H sentence,written,,,,,no,,Written Content
+alcohol-free-drug-free-campus-policy-100-9,student-rights,Alcohol-free/Drug-free Campus Policy (100.9),written,100.9,,,,no,,Written Content
+tobacco-free-smoke-free-campus-policy-100-15,student-rights,Tobacco-free/Smoke-free Campus Policy (100.15),written,100.15,,,,no,,Written Content
+preventing-sexual-misconduct-100-31,student-rights,Preventing Sexual Misconduct (100.31),written,100.31,,,,no,,Written Content
+sex-offender-registration,student-rights,Sex Offender Registration,web,,1091,https://iecc.edu/node/1091,all,yes,same,Node 1091 - web and catalog match.
+chronic-communicable-diseases-100-10,student-rights,Chronic Communicable Diseases (100.10),web,100.10,1097,https://iecc.edu/node/1097,all,yes,same,Node 1097 - Same on web
+hazing-policy-500-28,student-rights,Hazing Policy (500.28),web,500.28,2567,https://iecc.edu/node/2567,all,yes,partly,"Node 2567 - same on web, but there are some links that would need to be removed."
+hazing-transparency-report-sentence,student-rights,Hazing: transparency report sentence,written,,,,,no,,Written Content
+student-conduct-policy-500-8,student-rights,Student Conduct Policy (500.8),web,500.8,1092,https://iecc.edu/node/1092,all,yes,partly,Node 1092 - same on web except for final paragraph.
+student-conduct-where-to-view-the-code,student-rights,Student Conduct: where to view the code,note,,,,,no,,Differs on web
+policy-to-address-a-complaint-100-16,student-rights,Policy to Address a Complaint (100.16),web,100.16,907,https://iecc.edu/node/907,all,yes,partly,Node 907 with differences noted below
+complaints-d-students-in-distance-delivery-education,student-rights,Complaints: D. Students in Distance Delivery Education,note,,,,,no,,This topic differs on web - problematic links on web.
+benefits-navigator-house-liaison,student-services,Benefits Navigator/HOUSE Liaison,written,,,,,no,,Written Content
+college-and-career-center-specialists,student-services,College and Career Center Specialists,web,,1165,https://iecc.edu/node/1165,all,yes,,"Node 1165, but probably consider just using written content since there’s more on the webpage and the final sentence here will need to be written in."
+child-care,student-services,Child Care,written,,,,,no,,Written Content
+myiecc,student-services,MyIECC,web,,840,https://iecc.edu/node/840,all,yes,same,Node 840 - matches web
+learning-commons,student-services,Learning Commons,written,,,,,no,,Written Content
+counseling-and-mental-health-resources,student-services,Counseling and Mental Health Resources,written,,,,,no,,Written Content
+veterans-services,student-services,Veterans’ Services,written,,,,,no,,Written Content
+dining-dollars-meal-plans-intro,student-services,Dining Dollars Meal Plans: intro,web,,1238,https://iecc.edu/node/1238,all,yes,partly,"Similar on Node 1238, but we didn’t single out OCC here to keep it more general."
+dining-dollars-meal-plans,student-services,Dining Dollars Meal Plans,web,,1238,https://iecc.edu/node/1238,all,yes,,Node 1238
+federal-trio-programs,student-services,Federal TRIO Programs,written,,,,,no,,Written Content - Content is reviewed by Wain and Tiffany each year
+adult-education,student-services,Adult Education,written,,,,,no,,Written Content
+perkins-v,student-services,Perkins V,written,,,,,no,,Written Content (Rob Jackman)
+student-organizations-and-athletics,student-services,Student Organizations and Athletics,written,,,,,no,,Written Content
+business-and-industry,student-services,Business and Industry,written,,,,,no,,Written Content
+tuition,financial,Tuition,written,,,,,no,,Written Content - There are many times that there are 2 sets of Tuition included on web due to the current term’s tuition being in effect when updated tuition needs to be posted for an upcoming term.
+universal-fees,financial,Universal Fees,web,,143,https://iecc.edu/node/143,accordion:1,yes,,Node 143 - First Accordion
+miscellaneous-fees,financial,Miscellaneous Fees,web,,143,https://iecc.edu/node/143,accordion:2,yes,,Node 143 - Second accordion
+program-course-fees,financial,Program & Course Fees,web,,143,https://iecc.edu/node/143,accordion:3,yes,,Node 143 - Third accordion
+program-course-fees-footnotes,financial,Program & Course Fees: footnotes,web,,143,https://iecc.edu/node/143,accordion:3,yes,,These are within Node 143 as well
+tuition-waivers,financial,Tuition Waivers,written,,138,https://iecc.edu/node/138,,no,,Written Content - Ref Node 138
+refund-policy,financial,Refund Policy,web,,970,https://iecc.edu/node/970,all,yes,partly,"Node 970, but there are a couple of sentences on the website with links and those are not identified here."
+student-financial-aid,financial,Student Financial Aid,written,,,,,no,,"Written Content - lots of this is duplicated on the web and in the handbook, but it does not present the same."
+transfer-program-information,transfer,Transfer Program Information,web,,1784,https://iecc.edu/node/1784,all,yes,,I’m assuming this will be replaced by something else. This table is on Node 1784
+transfer-programs,transfer,Transfer Programs,written,,,,,no,,Written Content that could change.
+iai-general-education-core-curriculum,transfer,IAI General Education Core Curriculum,web,,1717,https://iecc.edu/node/1717,body:1,yes,,Node 1717 - Body Section 1
+general-education-core-curriculum-credential-c104,transfer,General Education Core Curriculum Credential – C104,web,,1717,https://iecc.edu/node/1717,body:2,yes,,Node 1717 - Body Section 2
+iai-gecc-link-to-course-list,transfer,IAI GECC: link to course list,note,,,,,no,,This is a link on the website to a pdf of the next page.
+iai-gecc-codes,transfer,IAI GECC Codes,written,,,,,no,,This is not on the website and I don’t know why we have to have it. The next page identifies all of these.
+iai-gecc-courses,transfer,IAI GECC Courses,written,,1717,https://iecc.edu/node/1717,,no,,This is written content and I use this page as a pdf link on Node 1717. Eventually you MIGHT be able to pull this in from FMPro if we’re able to identify the Gen Eds in the Column we’ve discussed.
+associate-in-science-as-d110-and-the-two-outlines-after-it,transfer,Associate in Science (AS D110) and the two outlines after it,written,,,,,no,,"This and the following 2 pages are written content….and a joy to maintain. (NOT) They are not on the website in this form. With the intro of the other 29 Transfer Outlines, I don’t know what the future of these 3 are."
+associate-in-general-studies-ags-d595,transfer,Associate in General Studies (AGS D595),written,,,,,no,,Written Content - not on web in this format.
+certificate-in-general-studies-genst-c596,transfer,Certificate in General Studies (GENST C596),written,,,,,no,,Written Content - not on web in this format.
+nursing-introduction,health,Nursing: introduction,written,,,,,no,,"Written content - there is similar content on the web, but not the exact same."
+nursing-application-deadline-and-requirements,health,Nursing: Application Deadline and Requirements,web,,1068,https://iecc.edu/node/1068,all,yes,partly,"Node 1068, but there’s info that precedes it on the webpage."
+nursing-second-year-applicants,health,Nursing: second-year applicants,written,,,,,no,,I think this is all written content - may be in the handbook too. Although some may be duplicated in FMPro Program Overview.
+nursing-program-costs,health,Nursing: Program Costs,written,,,,,no,,Written Content
+associate-degree-in-nursing-nur-d350,health,Associate Degree in Nursing (NUR D350),filemaker,,,,,no,,Will come from FMPro I assume. This might get tricky depending on whether the Program Overview will be used from FMPro.
+academic-progress-nursing,health,Academic Progress/Nursing,filemaker,,,,,no,,Some of this is in FMPro Program Overview.
+basic-nurse-assistant-training-program,health,Basic Nurse Assistant Training Program,filemaker,,,,,no,,This is all from FMPro - the Program Overview and the curricula (which is good I would think)
+health-careers-certificate-hlth-c196,health,Health Careers Certificate (HLTH C196),filemaker,,,,,no,,This is all from FMPro - the Program Overview and the curricula (which is good I would think)
+physical-therapist-assistant-pta-d346,health,Physical Therapist Assistant (PTA D346),written,,,,,no,,Written Content
+pta-accreditation-and-licensing,health,PTA: Accreditation and Licensing,web,,1901,https://iecc.edu/node/1901,all,yes,,Node 1901
+pta-licensure-statement,health,PTA: licensure statement,filemaker,,,,,no,,This statement is from FMPro
+pta-application-requirements,health,PTA: Application Requirements,web,,1901,https://iecc.edu/wvc/pta?page_num=1&college=iecc,heading:Application Requirements,yes,,Node 1901 - https://iecc.edu/wvc/pta?page_num=1&college=iecc NOTE: If the pages’ sequence changes then so does this url.
+pta-requirements-after-acceptance,health,PTA: Requirements after acceptance,web,,1901,https://iecc.edu/wvc/pta?page_num=2&college=iecc,heading:Requirements after the Student is Accepted,yes,,Node 1901 - https://iecc.edu/wvc/pta?page_num=2&college=iecc NOTE: If the pages’ sequence changes then so does this url.
+pta-program-costs,health,PTA: Program Costs,written,,,,,no,,Written Content
+pta-program-progression,health,PTA: Program Progression,filemaker,,,,,no,,All of this is from FMPRo.
+radiography-xray-d327,health,Radiography (XRAY D327),web,,1259,https://iecc.edu/node/1259,all,yes,same,"Node 1259 - I’m sure a lot of this is on the website, but it’s not in this same format/same pages, etc."
+radiography-application-requirements,health,Radiography: Application Requirements,web,,,https://iecc.edu/radtech?page_num=1&college=iecc,heading:Application Requirements,yes,,From this page: https://iecc.edu/radtech?page_num=1&college=iecc
+radiography-prospective-students,health,Radiography: Prospective Students,written,,,,,no,,Dept head probably needs to reconcile all of this info.
+radiography-required-technical-standards,health,Radiography: Required Technical Standards,web,,,https://iecc.edu/radtech?page_num=1&college=iecc,all,yes,,On this page https://iecc.edu/radtech?page_num=1&college=iecc
+radiography-accepted-students,health,Radiography: Accepted Students,web,,,https://iecc.edu/radtech?page_num=2&college=iecc,heading:Accepted Students,yes,,This is on this page: https://iecc.edu/radtech?page_num=2&college=iecc
+radiography-transfer-students,health,Radiography: Transfer Students,web,,,https://iecc.edu/radtech?page_num=1&college=iecc,heading:Transfer Students,yes,,Probably need to have written content - it’s on this page https://iecc.edu/radtech?page_num=1&college=iecc but includes a link to the Transfer Credit Policy.:
+radiography-conduct-and-health,health,Radiography: Conduct and Health,web,,,https://iecc.edu/radtech?page_num=1&college=iecc,all,yes,,On this page: https://iecc.edu/radtech?page_num=1&college=iecc
+radiography-program-costs,health,Radiography: Program Costs,written,,,,,no,,Written Content
+radiography-curriculum-xray-d327,health,Radiography curriculum (XRAY D327),filemaker,,,,,no,,FMPro curricula
+medical-laboratory-technician-mlt-d249,health,Medical Laboratory Technician (MLT D249),filemaker,,,,,no,,From FMPro Program Overview
+mlt-how-to-apply,health,MLT: how to apply,written,,,,,no,,Written Content
+mlt-accreditation,health,MLT: Accreditation,web,,1012,https://iecc.edu/node/1012,heading:Accreditation,yes,,From Node 1012
+mlt-program-costs,health,MLT: Program Costs,written,,,,,no,,Written Content
+mlt-curriculum,health,MLT: curriculum,filemaker,,,,,no,,FMPro Curricula
+career-and-technical-programs,cte,Career and Technical Programs,written,,,,,no,,I think all of this is written content - I didn’t find it on the web.
+career-and-technical-programs-introduction,cte,Career and Technical Programs: introduction,written,,,,,no,,Written Content
+course-numbering,courses,Course Numbering,web,,109,https://iecc.edu/node/109,all,yes,,Node 109
+course-availability,courses,Course Availability,written,,,,,no,,Written Content
+course-prefixes,courses,Course Prefixes,written,,109,https://iecc.edu/node/109,,no,,Written Content - I also save this page as a pdf and post on Node 109 The only other place this info resides is in Banner.
+time-to-completion-for-cte-curricula-policy-800-5,appendices,Time to Completion for CTE Curricula Policy (800.5),policy+web,800.5,911,https://iecc.edu/node/911,all,yes,,Policy 800.5 and Node 911
+dual-credit-policy-500-31,appendices,Dual Credit Policy (500.31),policy,500.31,,,,no,,Dual Credit Policy 500.31 - no Node that I’m aware of
+appendix-credit-for-prior-learning-military-training-experie,appendices,Appendix: Credit for Prior Learning: Military Training/Experience,web,,893,https://iecc.edu/node/893,accordion:1,yes,,Node 893 - first accordion
+appendix-credit-for-prior-learning-certifications-and-licens,appendices,Appendix: Credit for Prior Learning: Certifications and Licensures,web,,893,https://iecc.edu/node/893,accordion:2,yes,,Node 893 - second accordion
+appendix-credit-for-prior-learning-tests-examinations,appendices,Appendix: Credit for Prior Learning: Tests/Examinations,web,,893,https://iecc.edu/node/893,accordion:3,yes,,Node 893 - third accordion
+appendix-credit-for-prior-learning-state-seal-of-biliteracy,appendices,Appendix: Credit for Prior Learning: State Seal of Biliteracy,web,,893,https://iecc.edu/node/893,accordion:4,yes,,Node 893 - 4th accordion
+appendix-credit-for-prior-learning-portfolio-evaluation,appendices,Appendix: Credit for Prior Learning: Portfolio Evaluation,web,,893,https://iecc.edu/node/893,accordion:5,yes,,Node 893 - 5th accordion.
+appendix-persistence-and-degree-completion,appendices,Appendix: Persistence and Degree Completion,written,,,,,no,,Written Content - appears nowhere but in the catalog
+appendix-educational-guarantee-policies,appendices,Appendix: Educational Guarantee Policies,web,,900,https://iecc.edu/node/900,body:2,yes,,Node 900 - Body Section 2
+appendix-family-educational-rights-and-privacy-policy-500-11,appendices,Appendix: Family Educational Rights and Privacy Policy (500.11),policy,500.11,872,https://iecc.edu/node/872,,no,,Policy 500.11 and it’s a pdf on Node 872
+appendix-appropriate-use-of-information-technology-resources,appendices,Appendix: Appropriate Use of Information Technology Resources Policy (200.2),policy+web,200.2,839,https://iecc.edu/node/839,body:2,yes,,Policy 200.2 and also Node 839 - Body Section 2 only
+appendix-weapons-and-concealed-firearms-policy-100-28,appendices,Appendix: Weapons and Concealed Firearms Policy (100.28),policy+web,100.28,1086,https://iecc.edu/node/1086,all,yes,,Policy 100.28 and Node 1086
+appendix-alcohol-free-drug-free-campus-policy-100-9,appendices,Appendix: Alcohol-free/Drug-free Campus Policy (100.9),policy+web,100.9,1101,https://iecc.edu/node/1101,"body:1,3",yes,,Policy 100.9 and Node 1101 - Body Sections 1 and 3 only
+appendix-tobacco-free-smoke-free-campus-policy-100-15,appendices,Appendix: Tobacco-free/Smoke-free Campus Policy (100.15),policy+web,100.15,1102,https://iecc.edu/node/1102,"body:1,3",yes,,Policy 100.15 and Node 1102 - Body Section 1 and 3
+appendix-preventing-sexual-misconduct-policy-100-31,appendices,Appendix: Preventing Sexual Misconduct Policy (100.31),policy,100.31,,,,no,,Policy 100.31 only
+illinois-eastern-community-college-district-no-529,appendices,Illinois Eastern Community College District No. 529,written,,,,,no,,This is the only place this is found

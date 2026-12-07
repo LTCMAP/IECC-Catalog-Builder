@@ -1,0 +1,139 @@
+{
+  "title": "Medical Laboratory Technician",
+  "award": "Associate in Applied Science",
+  "code": "MLT D249",
+  "group": "health",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 69.0,
+  "description": "The Medical Laboratory Technician (MLT) program prepares the graduate to assume responsibility in various laboratory settings: medical or non-medical, clinical diagnostic or research, hospital, or reference laboratories. The MLT program culminates in an Associate in Applied Science degree. Graduates of the program are eligible for national certification. All potential students must take the prescribed general education classes. Core classes in chemistry, hematology, serology, immunohematology, and microbiology study human diseases and laboratory tests that identify them. Students learn to operate equipment in medical laboratories and perform a wide range of procedures. Didactic and clinical instruction emphasize proper specimen collection and handling, understanding testing procedures, safety, quality control, acquisition of technical skills, and troubleshooting techniques. Medical Laboratory Technician students must pass all courses in the program, as well as the pre-program courses, with at least a C and maintain a minimum term GPA of 2.0 to proceed through the program.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "CHM 1130",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "CHM 1131",
+          "hours": 2.0,
+          "gened": true
+        },
+        {
+          "course": "LSC 2110",
+          "hours": 4.0
+        },
+        {
+          "course": "LSC 2111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "MLT 1201",
+          "hours": 2.0
+        },
+        {
+          "course": "MLT 1202",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "CHM 1132",
+          "hours": 3.0
+        },
+        {
+          "course": "CHM 1133",
+          "hours": 2.0
+        },
+        {
+          "course": "LSC 2112",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "MLT 1205",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 1210",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "label": "ENG 1111 or English Elective",
+          "credits": 3.0
+        },
+        {
+          "any": [
+            "SPE 1101",
+            "SPE 1111"
+          ],
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "MLT 2201",
+          "hours": 4.0
+        },
+        {
+          "course": "MLT 2202",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 2205",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 2220",
+          "hours": 3.0
+        },
+        {
+          "label": "MTH 1151 or Math Elective",
+          "credits": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "GEN 2297",
+          "hours": 1.0,
+          "gened": true
+        },
+        {
+          "course": "MLT 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 2221",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 2225",
+          "hours": 3.0
+        },
+        {
+          "course": "MLT 2230",
+          "hours": 2.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

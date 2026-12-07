@@ -1,0 +1,69 @@
+{
+  "title": "Gas Utility Construction & Srv",
+  "award": "Certificate",
+  "code": "GAS C306",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 35.5,
+  "description": "The Gas Utility Construction & Service program prepares students to install, maintain, and operate natural gas distribution systems used to supply residential, commercial, and industrial companies. Graduates will be able to enter one of the most technologically intensive industries in today’s economy, with potential careers in gas construction mechanics, gas meter mechanics, gas service mechanics, gas clerk estimation, gas regulator maintenance mechanics, gas appliance repair, and underground facilities location.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EPM 1200",
+          "hours": 0.5
+        },
+        {
+          "course": "GAS 1201",
+          "hours": 2.0
+        },
+        {
+          "course": "GAS 1202",
+          "hours": 5.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "GAS 1203",
+          "hours": 5.0
+        },
+        {
+          "course": "GAS 1204",
+          "hours": 5.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0
+        },
+        {
+          "course": "TRK 1201",
+          "hours": 7.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "GAS 1205",
+          "hours": 5.0
+        },
+        {
+          "course": "GAS 1206",
+          "hours": 2.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

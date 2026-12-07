@@ -1,0 +1,113 @@
+{
+  "title": "Coal Mining Technology",
+  "award": "Associate in Applied Science",
+  "code": "CMT D295",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 60.0,
+  "description": "Coal Mining Technology prepares the student for a rewarding career in the mining industry. The Illinois Department of Mines and Minerals, the U.S. Bureau of Mines, MSHA, United Mine Workers of America, and various coal companies have worked closely with IECC in the development of the program. Job opportunities for graduates in the mining industry include: maintenance foreman, repairman, miner, and various mine technician positions. Machine repair, welding, hydraulics, and electrical skills achieved in this program are transferable to occupations outside the mining industry.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "CMT 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 1250",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2250",
+          "hours": 4.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "CMT 1220",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 1240",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2210",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2260",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "CMT 1230",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2230",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2290",
+          "hours": 4.0
+        },
+        {
+          "label": "Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "CMT 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 2240",
+          "hours": 4.0
+        },
+        {
+          "label": "Communications Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Humanities Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "label": "Social Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 15.0,
+  "footnotes": [
+    "*One of these courses must satisfy the IECC human diversity requirement."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

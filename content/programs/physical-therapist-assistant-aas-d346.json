@@ -1,0 +1,118 @@
+{
+  "title": "Physical Therapist Assistant",
+  "award": "Associate in Applied Science",
+  "code": "PTA D346",
+  "group": "health",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 71.0,
+  "description": "",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "LSC 2111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "PTA 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "PTA 1206",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "LSC 2112",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "PTA 1205",
+          "hours": 4.0
+        },
+        {
+          "course": "PTA 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "PTA 1221",
+          "hours": 3.0
+        },
+        {
+          "course": "PTA 2202",
+          "hours": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "ENG 1111",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PSY 1101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "PTA 1211",
+          "hours": 4.0
+        },
+        {
+          "course": "PTA 2210",
+          "hours": 5.0
+        },
+        {
+          "course": "PTA 2211",
+          "hours": 4.0
+        },
+        {
+          "course": "PTA 2212",
+          "hours": 2.0,
+          "gened": true
+        },
+        {
+          "course": "PTA 2231",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "PTA 2232",
+          "hours": 1.0
+        },
+        {
+          "course": "PTA 2249",
+          "hours": 8.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 16.0,
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

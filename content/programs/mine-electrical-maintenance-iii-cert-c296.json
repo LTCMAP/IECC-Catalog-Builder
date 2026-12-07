@@ -1,0 +1,23 @@
+{
+  "title": "Mine Electrical Maintenance III",
+  "award": "Certificate",
+  "code": "CMT C296",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 8.0,
+  "description": "The Mine Electrical Maintenance III meets MSHA (Mine, Safety & Health Administration) training requirements for an electrical card.",
+  "terms": [
+    {
+      "name": "One Semester",
+      "items": [
+        {
+          "course": "CMT 2280",
+          "hours": 8.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

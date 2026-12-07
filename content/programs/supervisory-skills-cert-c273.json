@@ -1,0 +1,49 @@
+{
+  "title": "Supervisory Skills",
+  "award": "Certificate",
+  "code": "INDMG C273",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 21.0,
+  "description": "The Supervisory Skills certificate program provides students with effective skills in performance management, motivation, team development and time management.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "BUS 1101",
+          "hours": 3.0
+        },
+        {
+          "course": "BUS 1102",
+          "hours": 3.0
+        },
+        {
+          "any": [
+            "BUS 2104",
+            "ECN 2102"
+          ]
+        },
+        {
+          "course": "ENG 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "IND 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "SOC 1108",
+          "hours": 3.0
+        },
+        {
+          "course": "TQM 1206",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

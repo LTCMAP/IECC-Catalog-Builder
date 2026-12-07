@@ -1,0 +1,39 @@
+{
+  "title": "Tier 2 Mine Tech II",
+  "award": "Certificate",
+  "code": "MIT C592",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 13.0,
+  "description": "The Tier 2 Mine Tech II certificate provides core courses in mining technology and related courses. Job opportunities in aggregate mining through the certificate program include maintenance, repair, and various mine technician positions. Conveyor belt, law, and systems skills achieved in this program are transferable to occupations outside the mining industry.",
+  "terms": [
+    {
+      "name": "One Semester",
+      "items": [
+        {
+          "course": "CMT 1240",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 1270",
+          "hours": 2.0
+        },
+        {
+          "course": "CMT 2200",
+          "hours": 2.0
+        },
+        {
+          "course": "CMT 2290",
+          "hours": 3.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

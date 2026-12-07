@@ -1,0 +1,129 @@
+{
+  "title": "Automotive Technology",
+  "award": "Associate in Applied Science",
+  "code": "AUM D522",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 68.0,
+  "description": "The Automotive Technology degree program provides students with basic to advanced automotive skills. Students completing the degree can find employment as an auto mechanic, automotive service technician, automotive technician, shop foreman, etc. Jobs can be found in automotive dealerships; auto repair and maintenance shops; retailers and wholesalers of automotive parts; accessories and supplies; home and auto supply stores; automotive equipment rental and leasing companies; federal, state, and local governments; and automotive small business owners. The National Institute for ASE has awarded this automotive program the Master Automobile Service Technology Accreditation—the highest level of program accreditation. Upon degree completion, a student may transfer to select senior institutions to complete a baccalaureate degree. <img src=\"media/image14.jpg\" style=\"width:1.44792in;height:0.50677in\" alt=\"Graphical user interface, application, website Description automatically generated\" />",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AUM 1235",
+          "hours": 3.0
+        },
+        {
+          "course": "AUM 1236",
+          "hours": 5.0
+        },
+        {
+          "course": "AUM 2220",
+          "hours": 5.0
+        },
+        {
+          "course": "AUM 2222",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AUM 1237",
+          "hours": 3.0
+        },
+        {
+          "course": "AUM 1238",
+          "hours": 5.0
+        },
+        {
+          "course": "AUM 1239",
+          "hours": 4.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "AUM 2223",
+          "hours": 4.0
+        },
+        {
+          "course": "AUM 2276",
+          "hours": 3.0
+        },
+        {
+          "course": "AUM 2290",
+          "hours": 4.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ],
+          "gened": true
+        },
+        {
+          "any": [
+            "SPE 1101",
+            "SPE 1111"
+          ],
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "AUM 2224",
+          "hours": 2.0
+        },
+        {
+          "course": "AUM 2225",
+          "hours": 4.0
+        },
+        {
+          "course": "AUM 2228",
+          "hours": 5.0
+        },
+        {
+          "course": "AUM 2230",
+          "hours": 2.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0,
+          "gened": true
+        },
+        {
+          "label": "Social Science Gen Ed Elective¹* or Humanities Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 16.0,
+  "footnotes": [
+    "*Course must satisfy the IECC human diversity requirement."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

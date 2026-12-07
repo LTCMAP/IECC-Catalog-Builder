@@ -16,7 +16,9 @@ def _val(v):
     return str(v)
 
 
-def build_report(findings, changes: dict | None, meta: dict, n_courses: int, built_at: str, export_name: str) -> str:
+def build_report(findings, changes: dict | None, meta: dict, n_courses: int, built_at: str, export_name: str, web_sources=None) -> str:
+    from .websources import report_html
+    sources_html = report_html(web_sources or [])
     sev = Counter(f.severity for f in findings)
     by_rule = defaultdict(list)
     for f in findings:
@@ -69,7 +71,7 @@ summary .n{{margin-left:auto;font:600 13px Jost,system-ui;color:#55565a}}
 .pill.error{{background:#fde7e5;color:#b42318}} .pill.warning{{background:#e3f0f2;color:#01596a}} .pill.info{{background:#eceae4;color:#55565a}}
 table{{width:100%;border-collapse:collapse;font-size:14px}} th,td{{text-align:left;padding:6px 14px;border-top:1px solid #eeebe4;vertical-align:top}}
 th{{font:600 11px Jost,system-ui;letter-spacing:.08em;text-transform:uppercase;color:#55565a}}
-td.c{{white-space:nowrap;font-weight:700}} td.old{{color:#b42318;text-decoration:line-through}} td.new{{color:#146c2e}}
+td.c{{white-space:nowrap;font-weight:700}} td.muted{{color:#55565a;font-size:13px}} td.old{{color:#b42318;text-decoration:line-through}} td.new{{color:#146c2e}}
 .muted{{color:#55565a}} .lead{{font-size:17px}}
 </style></head><body>
 <header><h1>Catalog build report</h1><p>{esc(built_at)} · {esc(export_name)} · {esc(prod.get('NAME',''))} {esc(prod.get('VERSION',''))}</p></header>
@@ -85,6 +87,7 @@ td.c{{white-space:nowrap;font-weight:700}} td.old{{color:#b42318;text-decoration
 <h2>Data checks</h2>
 <p class="muted">Errors should be fixed in FileMaker before publishing. Warnings need a human decision. Notes were cleaned up automatically in the output, but are worth fixing at the source.</p>
 {''.join(rule_blocks)}
+{sources_html}
 </main></body></html>"""
 
 

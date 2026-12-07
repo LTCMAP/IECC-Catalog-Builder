@@ -1,0 +1,62 @@
+{
+  "title": "Paramedic",
+  "award": "Certificate",
+  "code": "PARA C412",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 48.0,
+  "description": "Graduates of the Paramedic program will have the knowledge and skills needed to perform pre-hospital medical and trauma advanced life support. With hands-on experience, students will learn how to accurately assess a patient’s condition, operate a cardiac monitor, interpret EKGs, initiate intravenous solutions, and administer lifesaving medications. With the use of advanced patient simulators, students will learn and develop lifesaving skills such as surgical cricothyrotomy, needle thoracostomy, and endotracheal intubation. This program follows the National Highway Traffic Safety Administration (NHTSA) and fulfills the prescribed requirements that are currently approved by the EMTP practice by the Illinois Department of Public Health (IDPH). The Paramedic program prepares students to pass the National Registry of EMTs Paramedic certification examination and practice as Registered Paramedics. *Program prerequisites include a current American Heart Association BLS Provider certification and current Illinois EMT-B licensure.* *IECC currently offers the C414 EMT certificate program that prepares students for the EMT-B licensure exam.*",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EPM 2204",
+          "hours": 10.5
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "EPM 2205",
+          "hours": 10.5
+        },
+        {
+          "course": "EPM 2210",
+          "hours": 1.5
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "EPM 2206",
+          "hours": 10.0
+        },
+        {
+          "course": "EPM 2211",
+          "hours": 2.5
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "EPM 2212",
+          "hours": 6.5
+        },
+        {
+          "label": "(First 8 weeks) EPM 2213 Paramedic Field Experience II",
+          "credits": 6.5
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,0 +1,131 @@
+{
+  "title": "Broadband Telecom",
+  "award": "Associate in Applied Science",
+  "code": "TEL D485",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 65.5,
+  "description": "The Broadband Telecom Associate in Applied Science degree is a course of study for individuals who desire employment working entry and mid-level positions in the evolving industry of broadband-related technologies. Students will be trained in copper and fiber optic cabling, home and business phone systems, computer hardware and software, networking, customer relations, outside plant construction, central office switching, and network security. Specific skills will include installation, maintenance, and safety of these various technologies. Students have the opportunity to prepare for and take industry standard certification exams as part of the curriculum. Training opportunities exist through paid internships with broadband telecom companies.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "FYE 1198",
+          "hours": 1.0
+        },
+        {
+          "course": "TEL 1201",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1202",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1203",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1204",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "FYE 1199",
+          "hours": 1.0
+        },
+        {
+          "course": "ENG 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "TEL 1232",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1233",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1234",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "TEL 2200",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "EDS 1210",
+          "hours": 0.5
+        },
+        {
+          "course": "SOC 1108",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "SPE 1111",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "TEL 2214",
+          "hours": 4.0
+        },
+        {
+          "label": "Physical Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "MTH 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PTT 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "TEL 1266",
+          "hours": 3.0
+        },
+        {
+          "course": "TEL 1276",
+          "hours": 3.0
+        },
+        {
+          "label": "> Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 18.0,
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

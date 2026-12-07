@@ -1,0 +1,64 @@
+{
+  "title": "Medical Assistant",
+  "award": "Certificate",
+  "code": "MEDA C192",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 27.5,
+  "description": "This program is a stackable credential within the Certified Medical Assistant (CMA) degree program. Students successfully completing the certificate may finish the Associate in Applied Science Degree by completing additional coursework. Medical Assistant students must complete all courses in the program with a minimum cumulative GPA of 2.0 to qualify for internships.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BOC 2260",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 1208",
+          "hours": 1.5
+        },
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 2267",
+          "hours": 4.0
+        },
+        {
+          "course": "LSC 2265",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0
+        },
+        {
+          "course": "HEA 1210",
+          "hours": 4.0
+        },
+        {
+          "course": "HEA 1218",
+          "hours": 2.0
+        },
+        {
+          "course": "HEA 2298",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

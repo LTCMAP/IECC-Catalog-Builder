@@ -1,0 +1,132 @@
+{
+  "title": "Process Technology",
+  "award": "Associate in Applied Science",
+  "code": "PTEC D302",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 60.0,
+  "description": "The Process Technology degree program prepares students to assume roles as operators and technicians in the process and manufacturing industries, including food processing, power production, water treatment, paper manufacturing, fuel production, and chemical and pharmaceutical manufacturing. This degree benefits individuals seeking employment within the processing industry as well as current industrial employees seeking advancement within the industry.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "DAP 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PTT 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "PTT 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "SOC 1108",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "CHM 1120",
+          "hours": 5.0,
+          "gened": true
+        },
+        {
+          "course": "ENG 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PTT 2201",
+          "hours": 4.0
+        },
+        {
+          "course": "PTT 2298",
+          "hours": 1.5
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "MAC 2203",
+          "hours": 3.5
+        },
+        {
+          "course": "PTT 1201",
+          "hours": 4.0
+        },
+        {
+          "course": "PTT 2205",
+          "hours": 3.0
+        },
+        {
+          "course": "PTT 2206",
+          "hours": 4.0
+        },
+        {
+          "course": "PTT 2208",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "GEN 2297",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PTT 2207",
+          "hours": 4.0
+        },
+        {
+          "course": "PTT 2209",
+          "hours": 3.0
+        },
+        {
+          "course": "SPE 1111",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 20.0,
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "PTT 1202",
+            "hours": 3.0
+          },
+          {
+            "course": "PTT 2212",
+            "hours": 6.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

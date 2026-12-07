@@ -1,0 +1,186 @@
+{
+  "title": "Agricultural Technology/Production",
+  "award": "Associate in Applied Science",
+  "code": "AGP D125",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 70.0,
+  "description": "The Agricultural Technology Production program prepares students for careers in farming as well as jobs in agricultural extension, agricultural communication, farm management, agricultural finance, agricultural production, soil and water conservation, and positions in agricultural service and supply industries. Students completing the program will be educated in basic agricultural sciences, such as soils, fertilizers, chemicals, animal nutrition, agronomy, animal science, and crop production. Students also will be prepared to meet the managerial, financial, and marketing challenges associated with farming. The flexibility of this program also allows students to upgrade their farm mechanics skills and to participate in livestock evaluation activities.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AGR 1111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "AGR 1112",
+          "hours": 4.0
+        },
+        {
+          "course": "AGR 1121",
+          "hours": 4.0
+        },
+        {
+          "label": "English Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGP 1218",
+          "hours": 3.0
+        },
+        {
+          "course": "AGP 1261",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2252",
+          "hours": 3.0
+        },
+        {
+          "label": "Math Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "AGP 1215",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "AGP 1262",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "AGP 1231",
+          "hours": 3.0
+        },
+        {
+          "course": "AGP 2243",
+          "hours": 2.0
+        },
+        {
+          "course": "AGP 2263",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1231",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2221",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2234",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "AGP 1223",
+          "hours": 3.0
+        },
+        {
+          "course": "AGP 2264",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1132",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "any": [
+            "AGR 1191",
+            "AGR 2292"
+          ]
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Approved Agriculture Elective",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 19.0,
+  "footnotes": [
+    "Accepted at SIU-C as a social science gen ed"
+  ],
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "AGR 1110",
+            "hours": 3.0
+          },
+          {
+            "course": "AGR 1200",
+            "hours": 1.0
+          },
+          {
+            "course": "AGR 1210",
+            "hours": 3.0
+          },
+          {
+            "course": "AGR 1221",
+            "hours": 3.0
+          },
+          {
+            "course": "HRT 1208",
+            "hours": 3.0
+          },
+          {
+            "course": "TRK 1210",
+            "hours": 1.0
+          },
+          {
+            "course": "WEL 1201",
+            "hours": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

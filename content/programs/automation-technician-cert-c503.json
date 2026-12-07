@@ -1,0 +1,39 @@
+{
+  "title": "Automation Technician",
+  "award": "Certificate",
+  "code": "INDMA C503",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 16.0,
+  "description": "",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "INM 2206",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2207",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2208",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2211",
+          "hours": 4.0
+        },
+        {
+          "course": "INM 2212",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

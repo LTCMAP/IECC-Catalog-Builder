@@ -1,0 +1,136 @@
+{
+  "title": "Electrical Distribution Systems",
+  "award": "Associate in Applied Science",
+  "code": "EDS D166",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 60.0,
+  "description": "The Electrical Distribution Systems degree program prepares individuals to build, repair, and maintain both overhead and underground electrical distribution systems, all while emphasizing safe work practices and critical thinking. Students will learn to climb wooden pole structures, operate equipment, and perform pole-top rescues. Program completers will also graduate with a Chemical Applicator certification and a Flagger certification.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EDS 1201",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1203",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1210",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGR 1215",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1205",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1206",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 2201",
+          "hours": 5.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "EDS 2208",
+          "hours": 2.5
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "EDS 2202",
+          "hours": 4.0
+        },
+        {
+          "course": "EDS 2203",
+          "hours": 4.0
+        },
+        {
+          "course": "EDS 2206",
+          "hours": 3.0
+        },
+        {
+          "label": "ENG 1201 or English Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Social Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "EDS 2204",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 2207",
+          "hours": 4.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0,
+          "gened": true
+        },
+        {
+          "course": "PHY 1111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "any": [
+            "SPE 1111",
+            "SPE 1101"
+          ],
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 17.0,
+  "footnotes": [
+    "*Course must satisfy the IECC human diversity requirement."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

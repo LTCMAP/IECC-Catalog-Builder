@@ -1,0 +1,56 @@
+{
+  "title": "Broadband Technician",
+  "award": "Certificate",
+  "code": "TEL C486",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 31.0,
+  "description": "The Broadband Technician certificate prepares students for entry-level positions in the broadband telecommunications industry. Students receive an introduction to telecom basics, telecom electronics, cable splicing, station installation, structured cabling systems, networking fundamentals, and fiber optics. This program consists of three stackable micro-certificates.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "TEL 1201",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1202",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1203",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1204",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "TEL 1232",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1233",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1234",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

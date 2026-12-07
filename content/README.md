@@ -36,3 +36,11 @@ To refresh from the website, download the Policy Manual PDFs (iecc.edu/policyman
 The Board section prints from `board.json` (wherever `{{trustees}}` appears in `sections/board.md`). Every build first checks the live trustees page (`trustees_url` in `catalog.json`) and reports any difference as an error: a trustee added or removed, a changed role or hometown, or new Board Treasurer/Secretary. If the site can't be reached, the report says so as a warning.
 
 When the website is right, run the builder once with `--update-trustees` to copy it into `board.json`. A trustee change also counts as "changed", so `--only-if-changed` runs rebuild when the board changes even if the FileMaker export didn't.
+
+## Where text comes from (`sources/`)
+
+`sources/source-map.csv` lists every piece of the catalog that isn't course data and where its text lives: a page on iecc.edu (Drupal node and which part of it), FileMaker, a Board policy, or written only for the catalog. It came from Lori Barger's comments on the 2027–2028 draft.
+
+Every build reads the website parts and compares them with the copies saved in `sources/web/`. When a page changes, the report says **Website text changed** and links to it. Update the catalog text if needed, then run the builder once with `--update-web-sources` to save the new copies. A line containing only `{{web <id>}}` in a section file prints a saved copy as-is.
+
+Full details, including how to point a row at a different part of a page: `docs/CONTENT-SOURCES.md`.

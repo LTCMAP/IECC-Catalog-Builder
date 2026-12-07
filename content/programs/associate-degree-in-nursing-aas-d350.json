@@ -1,0 +1,100 @@
+{
+  "title": "Associate Degree in Nursing",
+  "award": "Associate in Applied Science",
+  "code": "NUR D350",
+  "group": "health",
+  "campuses": [
+    "FCC",
+    "LTC",
+    "OCC",
+    "WVC"
+  ],
+  "stated_total": 72.0,
+  "description": "",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "LSC 2111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "NUR 1201",
+          "hours": 10.0
+        },
+        {
+          "course": "PSY 1101",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1111",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "LSC 2112",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "NUR 1202",
+          "hours": 10.0
+        },
+        {
+          "course": "PSY 2109",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "LSC 2110",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "NUR 2201",
+          "hours": 10.0
+        },
+        {
+          "course": "SOC 2101",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "ENG 1121",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "NUR 2202",
+          "hours": 10.0
+        },
+        {
+          "course": "NUR 2205",
+          "hours": 2.0
+        },
+        {
+          "course": "SPE 1101",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

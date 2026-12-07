@@ -1,0 +1,34 @@
+{
+  "title": "Health Careers",
+  "award": "Certificate",
+  "code": "HLTH C196",
+  "group": "health",
+  "campuses": [
+    "FCC",
+    "LTC",
+    "OCC",
+    "WVC"
+  ],
+  "stated_total": 17.0,
+  "description": "The Health Careers program is a health science technology program designed primarily for high school juniors and seniors who are interested in pursuing a career in the health care field. The first semester provides entry-level coursework; the second semester is the Basic Nurse Assistant Training Program.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "HLT 1203",
+          "hours": 7.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": []
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

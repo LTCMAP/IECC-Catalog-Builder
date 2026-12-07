@@ -1,0 +1,77 @@
+{
+  "title": "Welding and Cutting",
+  "award": "Certificate",
+  "code": "WELCT C570",
+  "group": "cte",
+  "campuses": [
+    "LTC",
+    "OCC"
+  ],
+  "stated_total": 34.0,
+  "description": "The Welding and Cutting certificate is designed to prepare welders, cutters, burners, and related personnel to meet the needs of the area and national industry. Jobs are available in local industries, construction, oil field work, private enterprises, and farming.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "MTH 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "WEL 1210",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1215",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1220",
+          "hours": 4.0
+        },
+        {
+          "course": "WEL 1225",
+          "hours": 4.0
+        },
+        {
+          "course": "WEL 1230",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1260",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "WEL 1235",
+          "hours": 3.0
+        },
+        {
+          "course": "WEL 1240",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1245",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1250",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 2225",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

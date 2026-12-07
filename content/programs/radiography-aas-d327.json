@@ -1,0 +1,142 @@
+{
+  "title": "Radiography",
+  "award": "Associate in Applied Science",
+  "code": "XRAY D327",
+  "group": "health",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 71.5,
+  "description": "",
+  "terms": [
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "label": "MTH 1201 or College Level Math",
+          "credits": 2.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "LSC 2111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "RAD 1201",
+          "hours": 3.5
+        },
+        {
+          "course": "RAD 1204",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 1206",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "LSC 2112",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "RAD 1209",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 1224",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 1226",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "any": [
+            "ENG 1111",
+            "SPE 1101"
+          ],
+          "gened": true
+        },
+        {
+          "course": "RAD 1219",
+          "hours": 2.0
+        },
+        {
+          "course": "RAD 1236",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "RAD 2222",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 2227",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 2228",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 2246",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "any": [
+            "PSY 1101",
+            "SOC 2101",
+            "SOC 2104"
+          ],
+          "gened": true
+        },
+        {
+          "course": "RAD 2201",
+          "hours": 2.0
+        },
+        {
+          "course": "RAD 2204",
+          "hours": 4.0
+        },
+        {
+          "course": "RAD 2221",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 16.0,
+  "footnotes": [
+    "²Course satisfies the IECC human diversity requirement."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

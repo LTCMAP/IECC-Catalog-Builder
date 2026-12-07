@@ -1,0 +1,54 @@
+{
+  "title": "Workplace Skills",
+  "award": "Certificate",
+  "code": "INDMG C271",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 22.0,
+  "description": "The Workplace Skills certificate program prepares individuals with entry-level employment skills used in business and industry settings. Graduates of this certificate will be proficient in the general skills necessary for quality interpersonal interaction.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ]
+        },
+        {
+          "course": "FYE 1198",
+          "hours": 1.0
+        },
+        {
+          "course": "FYE 1199",
+          "hours": 1.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 3.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 4.0
+        },
+        {
+          "label": "College Level Math SPE 1101 Fundamentals of Effective Speaking or SPE 1111",
+          "credits": 3.0
+        },
+        {
+          "label": "Electives",
+          "credits": 7.0,
+          "diversity": true
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    "*Highly recommended are customer service courses and other business or office management courses.",
+    "."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

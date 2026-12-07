@@ -1,0 +1,40 @@
+{
+  "title": "Nail Technology",
+  "award": "Certificate",
+  "code": "NAILS C259",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 16.0,
+  "description": "Nail Technology students will receive basic training in regard to personal and public hygiene, ethics, sterilization and disinfection, and OSHA standards. Classroom instruction will also cover subject areas including cells, metabolism and body systems, the theory of massage, Illinois state laws, and management practices. Clinical training will focus on manicures, pedicures, fabric and sculpting procedures, light cured gels, and massaging of the extremities. Students must complete 350 hours in the study of nail technology extending over a period of not less than 8 weeks nor more than 2 consecutive years and pass the examination authorized by the Illinois Department of Financial and Professional Regulation to receive a licensure as a nail technician. Professional Licensure Information",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "COS 1261",
+          "hours": 4.0
+        },
+        {
+          "course": "COS 1262",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "COS 1263",
+          "hours": 4.0
+        },
+        {
+          "course": "COS 1264",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

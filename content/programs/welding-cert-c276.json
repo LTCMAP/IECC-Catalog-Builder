@@ -1,0 +1,48 @@
+{
+  "title": "Welding",
+  "award": "Certificate",
+  "code": "WELD C276",
+  "group": "cte",
+  "campuses": [
+    "LTC",
+    "OCC"
+  ],
+  "stated_total": 19.0,
+  "description": "This certificate program introduces students to welding techniques that prepare graduates for employment in the welding industry and other industries that benefit from the skills of welders. The curriculum includes types and use of equipment and materials, skill performance, safety, and blueprint reading. The program prepares graduates for entry-level employment in the welding industry. It also benefits incumbent workers within the welding industry by building welding skills.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "MTH 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "WEL 1210",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1215",
+          "hours": 2.0
+        },
+        {
+          "label": "WEL 1220 or Elective",
+          "credits": 4.0
+        },
+        {
+          "course": "WEL 1225",
+          "hours": 4.0
+        },
+        {
+          "course": "WEL 1230",
+          "hours": 2.0
+        },
+        {
+          "course": "WEL 1260",
+          "hours": 2.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

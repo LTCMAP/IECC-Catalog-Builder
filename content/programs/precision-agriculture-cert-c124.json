@@ -1,0 +1,72 @@
+{
+  "title": "Precision Agriculture",
+  "award": "Certificate",
+  "code": "AGP C124",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 25.0,
+  "description": "The Precision Agriculture certificate focuses on the theory and hands-on applications required to gain entry-level employment opportunities in the agricultural industries. The certificate demonstrates completion of basic precision agricultural technology training.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AGP 1201",
+          "hours": 1.0
+        },
+        {
+          "course": "AGP 1261",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1216",
+          "hours": 2.0
+        },
+        {
+          "course": "EDU 1108",
+          "hours": 2.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGP 1262",
+          "hours": 2.0
+        },
+        {
+          "course": "AGP 2202",
+          "hours": 1.0
+        },
+        {
+          "course": "AGR 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1281",
+          "hours": 3.0
+        },
+        {
+          "course": "TRK 1210",
+          "hours": 1.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

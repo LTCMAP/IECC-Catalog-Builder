@@ -1,0 +1,59 @@
+{
+  "title": "Cosmetology",
+  "award": "Certificate",
+  "code": "COSME C260",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 42.0,
+  "description": "The Cosmetology program is a career and technical program licensed by the Illinois Department of Financial and Professional Regulation. Satisfactory progress in the program will more than meet the 1,500 hours required by the Illinois Department of Financial and Professional Regulation before taking the state licensing exam. In order to accomplish this, students are enrolled for 40 hours per week, Monday through Friday, when school is in session. Students are accepted into the program at the beginning of fall or spring semester and must complete three (3) consecutive semesters which will include one (1) summer session. In addition to tuition, cosmetology students are required to buy clinic shoes, a cosmetology kit, and textbooks. Completion of the program qualifies the student to take a state examination for registration as a licensed cosmetologist in the state of Illinois. Professional Licensure Information This program of study prepares students to seek a professional licensure or certification in the state of Illinois and may not meet minimum requirements for other states. See the Professional Licensure Disclosure at [www.iecc.edu/licensuredisclosure](http://www.iecc.edu/licensuredisclosure) for more information.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BUS 1201",
+          "hours": 2.0
+        },
+        {
+          "course": "COS 1200",
+          "hours": 12.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "COS 1210",
+          "hours": 12.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "COS 1220",
+          "hours": 8.0
+        },
+        {
+          "course": "PEG 1137",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

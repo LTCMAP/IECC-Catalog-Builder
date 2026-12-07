@@ -1,0 +1,27 @@
+{
+  "title": "Combination Technician",
+  "award": "Certificate",
+  "code": "TEL C479",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 8.0,
+  "description": "The Combination Technician micro-certificate is designed to help students gain experience as broadband combination technicians. Students will learn to install copper and fiber optic services to businesses and homes. This will include experience installing and configuring network interface devices (NID), optical network terminals (ONT), and maintaining a service vehicle. Troubleshooting and diagnosing various problems experienced by combination technicians will also be covered.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "TEL 1203",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1233",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

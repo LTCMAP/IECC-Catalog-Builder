@@ -1,0 +1,138 @@
+{
+  "title": "Criminal Justice",
+  "award": "Associate in Applied Science",
+  "code": "JUS D390",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 65.0,
+  "description": "The Associate in Applied Science in Criminal Justice prepares students for entry-level careers in the criminal justice system, including law enforcement, corrections, and related public safety fields. The program provides a comprehensive overview of the structure and function of the criminal justice system, with coursework that emphasizes applied learning in policing practices, corrections, criminal law, and community relations. Students gain practical experience in report writing, problem-solving, and ethical decision-making, preparing them for careers in law enforcement agencies, correctional institutions, and private security. Emphasis is placed on ethical conduct, cultural awareness, and effective interaction with diverse populations. Graduates are prepared for employment in local, state, and federal agencies, including positions such as police officer, correctional officer, probation assistant, and security specialist.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "ENG 1111",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "FYE 1198",
+          "hours": 1.0
+        },
+        {
+          "course": "JUS 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "PSY 1101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "SPE 1111",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "FYE 1199",
+          "hours": 1.0
+        },
+        {
+          "course": "JUS 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 1205",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 1211",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 2253",
+          "hours": 3.0
+        },
+        {
+          "label": "MTH 1201 or College Level Math",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "JUS 2200",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "JUS 1220",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 1221",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 2201",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 2240",
+          "hours": 3.0
+        },
+        {
+          "course": "PLS 2103",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "JUS 1230",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 2202",
+          "hours": 3.0
+        },
+        {
+          "course": "JUS 2220",
+          "hours": 3.0
+        },
+        {
+          "course": "PEG 1137",
+          "hours": 3.0
+        },
+        {
+          "course": "PSY 2111",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 15.0,
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

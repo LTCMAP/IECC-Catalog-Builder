@@ -13,7 +13,7 @@ import re
 import urllib.request
 from pathlib import Path
 
-DEFAULT_URL = "https://iecc.edu/iecc/about-employment/iecc-district/board-trustees"
+DEFAULT_URL = "https://iecc.edu/node/2770"  # Board of Trustees page (Drupal node 2770)
 CARD = re.compile(r'class="card-label"[^>]*>(.*?)</div>.*?class="card-title"[^>]*>(.*?)</div>', re.S)
 CARD = re.compile(r'''class=["']card-label["'][^>]*>(.*?)</div>.*?class=["']card-title["'][^>]*>(.*?)</div>''', re.S)  # single or double quotes
 OFFICERS = re.compile(r"([A-Z][\w.'-]+(?: [A-Z][\w.'-]+)+) currently serves as the Board Treasurer and ([A-Z][\w.'-]+(?: [A-Z][\w.'-]+)+) as the Board Secretary")

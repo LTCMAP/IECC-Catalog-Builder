@@ -1,0 +1,81 @@
+{
+  "title": "Medical Coding Associate",
+  "award": "Certificate",
+  "code": "MCOD C189",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 38.0,
+  "description": "Delivering quality healthcare depends on capturing accurate and timely medical data; medical coding professionals fulfill this need as key players in the healthcare workplace. The OCC Medical Coding Associate certificate program will prepare students for the Certificate Coding Associate exam/certification ([http://www.ahima.org/certification/cca.aspx](http://www.ahima.org/certification/cca.aspx)). Health information coding is the transformation of verbal descriptions of diseases, injuries, and procedures into numeric or alphanumeric designations. The coding of health-related data permits access to medical records by diagnoses and procedures for use in clinical care, research, and education. Medical coders assign a code to each diagnosis and procedure by using classification systems software. The classification system determines the amount for which healthcare providers will be reimbursed if the patient is covered by Medicare, Medicaid, or other insurance programs using the system. Coders may use several coding systems, such as those required for ambulatory settings, physician offices, or long-term care. Medical Coding Associate students must pass all courses in the program with at least a C and maintain a minimum term GPA of 2.0 to proceed through the program.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "DAP 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 2.0
+        },
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 2264",
+          "hours": 3.0
+        },
+        {
+          "course": "MED 2204",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "HEA 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 2266",
+          "hours": 3.0
+        },
+        {
+          "course": "LSC 2265",
+          "hours": 3.0
+        },
+        {
+          "course": "MED 2206",
+          "hours": 3.0
+        },
+        {
+          "course": "MED 2208",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "MED 2209",
+          "hours": 4.0
+        },
+        {
+          "course": "MED 2211",
+          "hours": 1.0
+        },
+        {
+          "course": "MED 2298",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

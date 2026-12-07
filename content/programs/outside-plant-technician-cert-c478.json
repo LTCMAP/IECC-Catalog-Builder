@@ -1,0 +1,27 @@
+{
+  "title": "Outside Plant Technician",
+  "award": "Certificate",
+  "code": "TEL C478",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 8.0,
+  "description": "The Outside Plant Technician micro-certificate is designed to help students gain experience as broadband outside plant technicians. Students will learn to install and splice copper and fiber optic cabling. Students will also have the opportunity to obtain the nationally recognized Certified Fiber Optic Technician (CFOT) certificate through the Fiber Optic Association as part of the coursework. Students will be trained on heavy equipment, which includes bucket truck, derrick digger, and plow operation and maintenance.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "TEL 1204",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1234",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

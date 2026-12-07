@@ -1,0 +1,24 @@
+{
+  "title": "Small Business Development",
+  "award": "Certificate",
+  "code": "ENT C184",
+  "group": "cte",
+  "campuses": [
+    "LTC",
+    "OCC"
+  ],
+  "stated_total": 6.0,
+  "description": "This program prepares students with the fundamental knowledge to start their own businesses. Topics covered include the development, administration, and management of business, with emphasis placed on marketing research, business plans, funding, structures and legalities, and financials, among other topics. Successful completers may pursue employment in the business discipline or create their own businesses.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "ENT 1212",
+          "hours": 6.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

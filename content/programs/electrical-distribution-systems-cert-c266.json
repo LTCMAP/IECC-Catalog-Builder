@@ -1,0 +1,76 @@
+{
+  "title": "Electrical Distribution Systems",
+  "award": "Certificate",
+  "code": "EDS C266",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 34.5,
+  "description": "This program is a stackable credential within the Electrical Distribution Systems degree program. Students successfully completing this certificate may finish the Associate in Applied Science Degree by completing additional coursework.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EDS 1201",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1203",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1205",
+          "hours": 3.0
+        },
+        {
+          "course": "EDS 1206",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGR 1215",
+          "hours": 2.0
+        },
+        {
+          "course": "EDS 1210",
+          "hours": 0.5
+        },
+        {
+          "course": "EDS 2201",
+          "hours": 5.0
+        },
+        {
+          "course": "EDS 2202",
+          "hours": 4.0
+        },
+        {
+          "course": "EDS 2203",
+          "hours": 4.0
+        },
+        {
+          "course": "EDS 2204",
+          "hours": 3.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

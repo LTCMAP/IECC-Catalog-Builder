@@ -1,5 +1,5 @@
 {
-  "year": "2026–2027",
+  "year": "2027–2028",
   "title": "Academic Catalog",
   "district": "Illinois Eastern Community Colleges",
   "url": "www.iecc.edu/catalog",
@@ -113,7 +113,8 @@
       "id": "health",
       "title": "Health Professions",
       "type": "programs",
-      "program_group": "health"
+      "program_group": "health",
+      "text": "sections/health.md"
     },
     {
       "id": "cte",
@@ -125,7 +126,8 @@
     {
       "id": "courses",
       "title": "Course Information",
-      "type": "courses"
+      "type": "courses",
+      "text": "sections/courses.md"
     },
     {
       "id": "appendices",
@@ -135,5 +137,6 @@
     }
   ],
   "policies_reviewed": "2026-06-30",
-  "trustees_url": "https://iecc.edu/iecc/about-employment/iecc-district/board-trustees"
+  "trustees_url": "https://iecc.edu/node/2770",
+  "web_base": "https://iecc.edu"
 }

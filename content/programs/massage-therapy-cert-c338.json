@@ -1,0 +1,73 @@
+{
+  "title": "Massage Therapy",
+  "award": "Certificate",
+  "code": "THM C338",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 29.0,
+  "description": "The Massage Therapy program provides students with the knowledge and skills needed for the field of massage therapy. Through the coursework within this program, students will be prepared to work in the wellness area of professional massage therapy. Requirements after the student is accepted into the program: 1. Make an appointment to meet with academic advisor.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "THM 1206",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1211",
+          "hours": 5.0
+        },
+        {
+          "course": "THM 1262",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "THM 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1215",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1230",
+          "hours": 1.0
+        },
+        {
+          "course": "THM 1240",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1250",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "THM 1220",
+          "hours": 3.0
+        },
+        {
+          "course": "THM 1255",
+          "hours": 2.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

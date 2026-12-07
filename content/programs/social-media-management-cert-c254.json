@@ -1,0 +1,66 @@
+{
+  "title": "Social Media Management",
+  "award": "Certificate",
+  "code": "MEDIA C254",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 30.0,
+  "description": "The Social Media Management certificate is designed to provide students with the skills to manage social media marketing strategies, advertising, promotion, and public relations activities utilizing traditional and new digital media formats. The certificate prepares individuals to function as public relations advisors, image managers, communications consultants, and digital media managers.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BRD 1101",
+          "hours": 3.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ]
+        },
+        {
+          "label": "Math/Science Gen Ed Elective",
+          "credits": 3.0
+        },
+        {
+          "label": "Social Science Gen Ed Elective",
+          "credits": 3.0
+        },
+        {
+          "label": "Speech Gen Ed Elective",
+          "credits": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "BRD 1208",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2218",
+          "hours": 3.0
+        },
+        {
+          "course": "ENG 1207",
+          "hours": 3.0
+        },
+        {
+          "course": "JLM 1111",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

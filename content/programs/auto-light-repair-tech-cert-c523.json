@@ -1,0 +1,50 @@
+{
+  "title": "Auto Light Repair Tech",
+  "award": "Certificate",
+  "code": "AUM C523",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 12.0,
+  "description": "The Auto Light Repair Tech program comes directly from standards set by the National Institute for Automotive Service Excellence (ASE). This certificate provides suitable training for employment in the automotive light repair industry such as lube shop technicians, tire shop technicians, detail work at dealerships, and parts stores. This certificate and the included courses have been evaluated by the National Institute for ASE and have met all required guidelines. The National Institute for ASE has awarded this automotive program the Master Automobile Service Technology Accreditation—the highest level of program accreditation. <img src=\"media/image14.jpg\" style=\"width:1.44792in;height:0.50677in\" alt=\"Graphical user interface, application, website Description automatically generated\" />",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AUM 1246",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AUM 1240",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "AUM 1244",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "AUM 1248",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

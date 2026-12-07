@@ -133,6 +133,11 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
     def item_row(it) -> tuple[str, float]:
         if "course" in it:
             cells, cr, var = course_cell(it["course"], it.get("gened"), it.get("diversity"))
+            if var and it.get("hours") is not None:
+                cr = float(it["hours"])  # variable-credit course: the program says how many hours it takes
+            elif it.get("hours") is not None and abs(float(it["hours"]) - cr) > 0.01 and by_code.get(it["course"]):
+                issues.append(("warning", "Program credits differ from FileMaker", it["course"],
+                               f"{p['title']} ({p['code']}) lists {it['course']} for {float(it['hours']):g} hours; FileMaker has {cr:g}."))
             return f"<tr>{cells}<td class='cr'>{'V' if var else ''}{cr:g}</td></tr>", cr
         if "any" in it:
             codes = it["any"]
@@ -186,6 +191,7 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
     if "d" in marks_used:
         notes.append("* Satisfies the IECC human diversity requirement")
     notes.append("V = variable credit")
+    notes.extend(esc(n) for n in p.get("footnotes", []))
     camp = "".join(
         f'<i class="on {c}">{l}</i>' if c in p.get("campuses", []) else '<i aria-hidden="true"></i>' for c, l, _ in CAMPUSES
     )
@@ -263,7 +269,9 @@ def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, lo
 
     def _md(name):
         from .trustees import expand as expand_trustees
-        return expand_trustees(expand((content_dir / name).read_text(encoding="utf-8"), content_dir, policy_reg, stats["issues"], name), content_dir)
+        from .websources import expand as expand_web
+        text = expand_web((content_dir / name).read_text(encoding="utf-8"), content_dir, stats["issues"], name)
+        return expand_trustees(expand(text, content_dir, policy_reg, stats["issues"], name), content_dir)
     programs = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((content_dir / "programs").glob("*.json"))]
     _reg = content_dir / "programs" / "program-registry.csv"
     registry_by_code = {}

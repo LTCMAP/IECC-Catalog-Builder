@@ -1,0 +1,68 @@
+{
+  "title": "Music and Media",
+  "award": "Certificate",
+  "code": "MEDIA C257",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 30.0,
+  "description": "The Music and Media certificate requires 30 credit hours of coursework in music performance, recording, and audio technology.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BRD 1101",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1215",
+          "hours": 3.0
+        },
+        {
+          "course": "MUS 1101",
+          "hours": 3.0
+        },
+        {
+          "label": "Music Elective",
+          "credits": 2.0
+        },
+        {
+          "label": "Applied Music Elective",
+          "credits": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "BRD 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1208",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "MUS 1103",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

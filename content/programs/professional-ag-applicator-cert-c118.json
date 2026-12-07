@@ -1,0 +1,56 @@
+{
+  "title": "Professional Ag Applicator",
+  "award": "Certificate",
+  "code": "AGB C118",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 22.0,
+  "description": "With the rise of geographical information systems (GIS), field mapping, and computer-controlled applicators, a new class of employee has been created in the agri-business sector. Individuals who bring the varied skills of Commercial Driver’s License, Chemical Applicator Certification, a basic understanding of computers, and a basic understanding of GIS are in demand as the operators of Agricultural Chemical Applicators. These large, \\$250,000 computerized chemical applicator “trucks” require operators with the above-mentioned skills. Such skills are being sought after by dealers and distributors of agricultural fertilizers and chemicals. This certificate program, whether sought in conjunction with an AAS or as a stand-alone certificate, provides the student with employable skills and the employers with the skilled employees. It formalizes the instruction and retraining which has been evolving over the last few years. It continues to provide the retraining of existing employees as well as provide added credentials and employability for AAS graduates who choose to seek this certificate in addition to the agricultural degree program.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AGR 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1261",
+          "hours": 4.0
+        },
+        {
+          "course": "TRK 1210",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGR 1215",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1262",
+          "hours": 4.0
+        },
+        {
+          "course": "AGR 1281",
+          "hours": 3.0
+        },
+        {
+          "course": "EDU 1108",
+          "hours": 2.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

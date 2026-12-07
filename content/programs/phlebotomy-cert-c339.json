@@ -1,0 +1,48 @@
+{
+  "title": "Phlebotomy",
+  "award": "Certificate",
+  "code": "PHB C339",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 17.0,
+  "description": "The Phlebotomy certificate program teaches skills and techniques to students who are interested in a variety of health care professions. Students learn techniques for the collection of blood from patients or donors for diagnostic testing. In addition, ethical and legal responsibilities, effective communication skills and safe practices are studied. Phlebotomists are employed in hospitals, hospital laboratories, physicians’ offices, clinics, blood banks, commercial laboratories, ambulatory health care services, home health care agencies, etc. Program Admission Requirements: - Student must be 18 years of age or older.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "PHB 1220",
+          "hours": 3.0
+        },
+        {
+          "course": "PHB 1222",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "GEN 2297",
+          "hours": 1.0
+        },
+        {
+          "course": "PHB 1224",
+          "hours": 4.0
+        },
+        {
+          "course": "PHB 1298",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

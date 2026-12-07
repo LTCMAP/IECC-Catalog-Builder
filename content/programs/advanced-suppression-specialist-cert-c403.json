@@ -1,0 +1,84 @@
+{
+  "title": "Advanced Suppression Specialist",
+  "award": "Certificate",
+  "code": "FIRES C403",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 28.5,
+  "description": "Graduates of the fire degree and certificate programs will have the knowledge, attitudes, skills, habits, and hands-on experience needed to perform a variety of firefighting functions, including fire scene operations, fire prevention, fire instruction, and hazardous materials operations. Graduates can apply their skills fighting fire, performing fire prevention inspections, and operating fire equipment. Graduates will be able to evaluate a fire scene, develop strategies for handling different types of fire incidents, develop pre-fire plans, evaluate a business/industry for fire hazards, and evaluate/manage a hazardous materials incident. Topics of study include: techniques of firefighting, hazardous materials, fire apparatus, fire service instruction, fire prevention, and first responder. Graduates will have the potential for employment as a firefighter, fire investigator, arson investigator, fire prevention officer, fire service executive support specialist, fire service vehicle operator, fire apparatus engineer, fire instructor, training program manager, fire officer, safety educator, or fire prevention inspector. Prior to enrollment in this program, fire department service records must be provided, if applicable. In addition to fees, students are required to have all safety gear that meets current National Fire Protection Association (NFPA) standards.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EPF 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "EPF 1205",
+          "hours": 1.0
+        },
+        {
+          "course": "EPF 1208",
+          "hours": 4.0
+        },
+        {
+          "course": "EPF 1209",
+          "hours": 4.0
+        },
+        {
+          "course": "EPH 1200",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "EMA 1200",
+          "hours": 2.0
+        },
+        {
+          "course": "EPF 1204",
+          "hours": 2.0
+        },
+        {
+          "course": "EPF 1219",
+          "hours": 1.0
+        },
+        {
+          "course": "EPF 1600",
+          "hours": 0.5
+        },
+        {
+          "course": "EPH 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "EPM 1200",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "EPF 1206",
+          "hours": 3.0
+        },
+        {
+          "course": "EPF 1207",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    "State/FEMA certifications accepted"
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Tier 1 Mine Tech I",
+  "award": "Certificate",
+  "code": "MIT C591",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 9.5,
+  "description": "The Tier 1 Mine Tech I certificate provides introductory core courses in mining technology and related courses. Job opportunities in aggregate mining through the certificate program include miner and various mine technician positions. Some skills achieved in this program are transferable to occupations outside the mining industry.",
+  "terms": [
+    {
+      "name": "One Semester",
+      "items": [
+        {
+          "course": "CMT 1200",
+          "hours": 2.5
+        },
+        {
+          "course": "CMT 1230",
+          "hours": 3.0
+        },
+        {
+          "course": "FYE 1198",
+          "hours": 1.0
+        },
+        {
+          "course": "GEL 1110",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

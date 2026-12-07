@@ -1,0 +1,35 @@
+{
+  "title": "Production Technician",
+  "award": "Certificate",
+  "code": "INDMA C507",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 12.0,
+  "description": "The purpose of the Production Technician program is to recognize, through certification, individuals who demonstrate mastery of the foundational core competencies of advanced manufacturing production at the entry-level to front-line supervisor through successful completion of the certification assessments. The program goal is to raise the level of performance of production technicians to help employers ensure their workforce increases the company's productivity and competitiveness. This program is ideal for individuals with limited to no prior knowledge of manufacturing to begin a career pathway in the high skill, high wage, in-demand manufacturing industry.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "INM 1212",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 1215",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,4 +1,4 @@
-# Student Learning
+<!-- Student Learning: imported from the 2027-2028 draft catalog. Edit freely; see docs/CONTENT-SOURCES.md for where each part of this text also lives (website, policy, FileMaker). -->
 
 ## Institutional Learning Goals
 
@@ -31,5 +31,7 @@ IECC’s learning goals reflect the mission, vision, values, and strategic goals
 - Reading
 - Teamwork
 - Technology Literacy
+- 
+- 
 
-> The Institutional Learning Priorities are addressed in a variety of meaningful ways throughout various curricular and/or co-curricular experiences and articulated with the Institutional Learning Goals for the purpose of program alignment.
+The Institutional Learning Priorities are addressed in a variety of meaningful ways throughout various curricular and/or co-curricular experiences and articulated with the Institutional Learning Goals for the purpose of program alignment.

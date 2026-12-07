@@ -1,0 +1,35 @@
+{
+  "title": "Equipment Technician",
+  "award": "Certificate",
+  "code": "INDMA C502",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 16.0,
+  "description": "",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "INM 1205",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2200",
+          "hours": 5.0
+        },
+        {
+          "course": "INM 2205",
+          "hours": 5.0
+        },
+        {
+          "label": "Technical Elective",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

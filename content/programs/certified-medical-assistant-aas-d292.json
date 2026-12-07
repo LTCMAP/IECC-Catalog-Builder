@@ -1,0 +1,128 @@
+{
+  "title": "Certified Medical Assistant",
+  "award": "Associate in Applied Science",
+  "code": "MEDA D292",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 60.5,
+  "description": "The Medical Assistant program prepares students to perform clerical duties and to assist in the clinical situations normally associated with medical offices, clinics, dental offices, hospitals, and other health-related settings. Responsibilities may include scheduling appointments, preparing and maintaining permanent records, arranging hospital admissions, typing reports, processing health insurance forms, ordering supplies, keeping financial records, preparing patients for examinations, taking vital signs, assisting with first aid, and collecting and processing specimens, among others. The program provides depth and breadth in conceptual, professional, and medical skills. Upon completion of the degree, students may take the CCMA/CMAA exam through the National Healthcareer Association (NHA) to become a Certified Medical Assistant. Students are also eligible to sit for the Certified Phlebotomy Technician and Certified EKG Technician tests. The program is designed to allow students to receive a CMA certificate after the first year of study and completion of the internship course. The second year of study can be completed online while the student is employed as a CMA. Certified Medical Assistant students must complete all courses in the program with a minimum cumulative GPA of 2.0 to qualify for internships.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BOC 2260",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 1208",
+          "hours": 1.5
+        },
+        {
+          "course": "HEA 1225",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 2267",
+          "hours": 4.0
+        },
+        {
+          "course": "LSC 2265",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1201",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 1.0,
+          "gened": true
+        },
+        {
+          "course": "HEA 1210",
+          "hours": 4.0
+        },
+        {
+          "course": "HEA 1218",
+          "hours": 2.0
+        },
+        {
+          "course": "HEA 2298",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "HEA 1209",
+          "hours": 1.0
+        },
+        {
+          "course": "HEA 2268",
+          "hours": 4.0
+        },
+        {
+          "course": "HEA 2270",
+          "hours": 3.0
+        },
+        {
+          "course": "HEA 2271",
+          "hours": 3.0
+        },
+        {
+          "course": "PSY 1101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "SPE 1101",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "HEA 2269",
+          "hours": 4.0
+        },
+        {
+          "course": "HEA 2272",
+          "hours": 3.0
+        },
+        {
+          "course": "LSC 1108",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PSY 2109",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "SOC 2101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 19.0,
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

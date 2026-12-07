@@ -26,10 +26,11 @@ From source: Python 3.10+, `pip install -r requirements.txt`, then `python build
 | Option | What it does |
 |---|---|
 | `--freeze` | Also writes this year's **edition of record** (`site/2026-27/`). Once per catalog year. |
-| `--only-if-changed` | Exits right away if the export, content and trustee list are unchanged (scheduled runs). |
+| `--only-if-changed` | Exits right away if the export, content, trustee list and website sources are unchanged (scheduled runs). |
 | `--no-pdf` / `--no-book` / `--no-idml` | Skip the PDFs / the full-catalog PDF / the IDML. |
 | `--update-trustees` | Copy the Board of Trustees from iecc.edu into `content/board.json`. |
 | `--no-web-checks` | Don't check iecc.edu (offline runs). |
+| `--update-web-sources` | Save the current iecc.edu text for every website source (after reviewing what changed). See `docs/CONTENT-SOURCES.md`. |
 
 ## config.json
 
@@ -65,7 +66,7 @@ From source: Python 3.10+, `pip install -r requirements.txt`, then `python build
 
 ## Content folder (`content/`)
 
-`catalog.json` (year, colleges, section list) · `sections/*.md` (section text; `{{policy 500.4}}` pulls a Board policy) · `calendar.csv` · `programs/` (registry + program requirement files) · `policies/` (Board Policy Manual register) · `board.json` (trustees, checked against iecc.edu every build) · `addenda/<year>.csv` (approved addenda).
+`catalog.json` (year, colleges, section list) · `sections/*.md` (section text; `{{policy 500.4}}` pulls a Board policy) · `calendar.csv` · `programs/` (registry + program requirement files) · `policies/` (Board Policy Manual register) · `board.json` (trustees, checked against iecc.edu every build) · `sources/source-map.csv` (where every piece of catalog text comes from: Drupal node, FileMaker, policy or written; website parts are checked every build, see `docs/CONTENT-SOURCES.md`) · `addenda/<year>.csv` (approved addenda).
 
 ## Checks performed
 
@@ -88,8 +89,10 @@ catalog_builder/publish.py     current / frozen editions, addenda, Drupal feeds,
 catalog_builder/pdfrender.py   PDF via WeasyPrint (Python package or bundled weasyprint.exe)
 catalog_builder/policies.py    Board policy register
 catalog_builder/trustees.py    Board of Trustees check
+catalog_builder/websources.py  where catalog text comes from; checks iecc.edu pages for changes
 catalog_builder/assets/        CSS, JS, fonts (Jost, EB Garamond: SIL OFL), IDML skeleton
 deploy/                        LOCAL-TEST.md, SERVER-SETUP.md, server config, scheduled task
 docs/DRUPAL-SETUP.md           Drupal content types + Feeds mapping
 tools/import_policies.py       rebuild content/policies from the Policy Manual PDFs
+tools/import_source_map.py     first import of the source map from the marked-up draft catalog (Word comments)
 ```

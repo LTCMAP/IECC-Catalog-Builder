@@ -1,0 +1,126 @@
+{
+  "title": "Industrial Maintenance Technology",
+  "award": "Associate in Applied Science",
+  "code": "INDMA D500",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 60.0,
+  "description": "The Industrial Maintenance Technology program is designed to train students for employment and advancement in today’s technologically advanced industrial workplace. The program provides students with a progression of three certificates that lead to the degree and provides current industry employees the opportunity to complete course requirements while maintaining a work schedule. Coursework included in the degree may transfer to a four-year college or university. The certificate and degree programs qualify graduates for machine maintenance positions or advancement in the industrial plant.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "any": [
+            "INM 1200",
+            "INM 1215"
+          ]
+        },
+        {
+          "course": "INM 1206",
+          "hours": 2.0
+        },
+        {
+          "any": [
+            "INM 1210",
+            "INM 1213"
+          ]
+        },
+        {
+          "course": "INM 2206",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2210",
+          "hours": 1.0
+        },
+        {
+          "any": [
+            "INM 2228",
+            "INM 1214"
+          ]
+        },
+        {
+          "label": "Math Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "INM 1205",
+          "hours": 3.0
+        },
+        {
+          "label": "INM 1212 or Technical Elective",
+          "credits": 3.0
+        },
+        {
+          "course": "INM 2200",
+          "hours": 5.0
+        },
+        {
+          "course": "INM 2208",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "INM 2205",
+          "hours": 5.0
+        },
+        {
+          "course": "INM 2212",
+          "hours": 3.0
+        },
+        {
+          "label": "SPE 1111 or Speech Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Humanities Gen Ed Elective¹* or Social Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "INM 2207",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2211",
+          "hours": 5.0
+        },
+        {
+          "label": "Communications Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "label": "General Education Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 15.0,
+  "footnotes": [
+    "*Course must satisfy the IECC human diversity requirement."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

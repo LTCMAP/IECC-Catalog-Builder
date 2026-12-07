@@ -1,0 +1,190 @@
+{
+  "title": "Human and Behavioral Health",
+  "award": "Associate in Applied Science",
+  "code": "HBH D425",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 60.0,
+  "description": "The Human and Behavioral Health/Social Work program prepares students for careers in the helping professions by providing practical knowledge and applied skills in case management, client advocacy, and community resource coordination. Students gain an understanding of mental health, substance use, family dynamics, and social service systems. Graduates are prepared for employment in social service agencies, community organizations, correctional facilities, and healthcare settings. Typical job titles include case aide, behavioral health technician, residential counselor, and community support worker.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "ENG 1111",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "FYE 1198",
+          "hours": 1.0
+        },
+        {
+          "course": "HBH 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "PSY 1101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "SOC 2101",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "SPE 1111",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ENG 1121",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "FYE 1199",
+          "hours": 1.0
+        },
+        {
+          "course": "HBH 1202",
+          "hours": 3.0
+        },
+        {
+          "label": "MTH 1104 or Math Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "course": "PHI 2101",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Approved Elective",
+          "credits": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "HBH 2205",
+          "hours": 3.0
+        },
+        {
+          "course": "LSC 1108",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "course": "LSC 1109",
+          "hours": 1.0,
+          "gened": true
+        },
+        {
+          "course": "PLS 2101",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Approved Elective",
+          "credits": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "EDU 1107",
+          "hours": 3.0
+        },
+        {
+          "course": "HBH 2206",
+          "hours": 4.0
+        },
+        {
+          "course": "PSY 1201",
+          "hours": 3.0
+        },
+        {
+          "label": "Approved Elective",
+          "credits": 2.0
+        },
+        {
+          "label": "Approved Elective",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 28.0,
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "HBH 2201",
+            "hours": 2.0
+          },
+          {
+            "course": "LSC 1105",
+            "hours": 4.0,
+            "gened": true
+          },
+          {
+            "course": "PSY 2104",
+            "hours": 3.0,
+            "gened": true
+          },
+          {
+            "course": "PSY 2105",
+            "hours": 3.0,
+            "gened": true
+          },
+          {
+            "course": "PSY 2109",
+            "hours": 3.0,
+            "gened": true
+          },
+          {
+            "course": "PSY 2111",
+            "hours": 3.0
+          },
+          {
+            "course": "SOC 2102",
+            "hours": 3.0
+          },
+          {
+            "course": "SOC 2103",
+            "hours": 3.0,
+            "gened": true
+          },
+          {
+            "course": "SOC 2104",
+            "hours": 3.0
+          },
+          {
+            "course": "SPN 1111",
+            "hours": 4.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

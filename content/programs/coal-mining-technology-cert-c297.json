@@ -1,0 +1,56 @@
+{
+  "title": "Coal Mining Technology",
+  "award": "Certificate",
+  "code": "CMT C297",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 29.0,
+  "description": "The Coal Mining Technology certificate provides introductory core courses in coal mining technology. Job opportunities through the certificate program are the same opportunities as listed for the degree and include: maintenance foreman, repairman, miner, and various mine technician positions. Machine repair, welding, hydraulics, and electrical skills achieved in this program are transferrable to occupations outside the mining industry.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "CMT 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 1210",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 1220",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 1240",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "CMT 1230",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 1250",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2210",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2290",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Operations Technician",
+  "award": "Certificate",
+  "code": "INDMA C501",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 16.0,
+  "description": "",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "INM 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 1206",
+          "hours": 2.0
+        },
+        {
+          "course": "INM 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "INM 2210",
+          "hours": 1.0
+        },
+        {
+          "course": "INM 2228",
+          "hours": 3.0
+        },
+        {
+          "label": "Math Gen Ed Elective",
+          "credits": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Basic Nurse Assistant Training Program",
+  "award": "Certificate",
+  "code": "BAID C335",
+  "group": "health",
+  "campuses": [
+    "FCC",
+    "LTC",
+    "OCC",
+    "WVC"
+  ],
+  "stated_total": 7.0,
+  "description": "The Basic Nurse Assistant Training certificate program is a concentrated lecture and laboratory program designed to meet the Illinois Department of Public Health certification requirements. Offered in an 8- to 15-week format, the program provides an introduction to the basic components of health care skills essential to the support and assistance of individuals and families in meeting basic human needs for people of all ages. Graduates with this certificate may find employment in long-term care facilities and home health care situations. The Health Care Worker Background Check Act requires that students complete a fingerprint background check. Fees will be paid by the student. The Basic Nurse Assistant Training Program must comply with Illinois regulations and IECC policy; therefore, requirements are subject to change.",
+  "terms": [
+    {
+      "name": "One Semester",
+      "items": [
+        {
+          "course": "BNA 1200",
+          "hours": 7.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

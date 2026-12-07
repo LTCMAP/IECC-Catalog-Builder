@@ -1,0 +1,186 @@
+{
+  "title": "Agricultural Technology/Business",
+  "award": "Associate in Applied Science",
+  "code": "AGB D115",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 69.0,
+  "description": "Graduates of the Agricultural Technology Business option program qualify for a variety of rewarding positions in areas such as agricultural sales, marketing, mid-management at dealerships or distributorships, research, or other agricultural positions. Job opportunities include operational or mid-management positions at agricultural suppliers of feed, seed, fertilizer, chemicals, grain, equipment, and other products and services. Students who complete this program will be able to communicate with other people, demonstrate a general knowledge of crop and livestock production, understand the problems of agriculture, be aware of the new developments in farming, and develop skills in marketing, management, and financing in agri-business.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AGR 1111",
+          "hours": 4.0,
+          "gened": true
+        },
+        {
+          "course": "AGR 1112",
+          "hours": 4.0
+        },
+        {
+          "course": "AGR 1121",
+          "hours": 4.0
+        },
+        {
+          "label": "English Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGP 1218",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1261",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 2252",
+          "hours": 3.0
+        },
+        {
+          "label": "Math Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "AGP 1215",
+          "hours": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "course": "AGR 1262",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "AGP 2243",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1231",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2221",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2234",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2241",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 2263",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "AGR 1132",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "any": [
+            "AGR 1191",
+            "AGR 2292"
+          ]
+        },
+        {
+          "course": "AGR 2235",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 2264",
+          "hours": 2.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Approved Agriculture Elective",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "gened_hours": 19.0,
+  "footnotes": [
+    "Accepted at SIU-C as a social science gen ed"
+  ],
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "AGR 1110",
+            "hours": 3.0
+          },
+          {
+            "course": "AGR 1200",
+            "hours": 1.0
+          },
+          {
+            "course": "AGR 1210",
+            "hours": 3.0
+          },
+          {
+            "course": "AGR 1221",
+            "hours": 3.0
+          },
+          {
+            "course": "HRT 1208",
+            "hours": 3.0
+          },
+          {
+            "course": "TRK 1210",
+            "hours": 1.0
+          },
+          {
+            "course": "WEL 1201",
+            "hours": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

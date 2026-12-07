@@ -1,0 +1,149 @@
+{
+  "title": "Sports Marketing and Media",
+  "award": "Associate in Applied Science",
+  "code": "MEDIA D251",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 60.0,
+  "description": "The Sports Marketing and Media program focuses on the development, use, critical evaluation, and regulation of new electronic communication technologies using computer applications. The program prepares individuals to function as developers and managers of communications for sports facilities, teams, and events using digital communications media.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BRD 1101",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1215",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2217",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "BRD 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1211",
+          "hours": 3.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ],
+          "gened": true
+        },
+        {
+          "course": "SPM 1111",
+          "hours": 3.0
+        },
+        {
+          "label": "Math/Science Gen Ed Elective",
+          "credits": 4.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "BRD 2210",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2219",
+          "hours": 3.0
+        },
+        {
+          "course": "SPM 2101",
+          "hours": 3.0
+        },
+        {
+          "label": "Humanities Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "label": "Social Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "BRD 2211",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2218",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2221",
+          "hours": 2.0
+        },
+        {
+          "course": "SPM 2102",
+          "hours": 3.0,
+          "diversity": true
+        },
+        {
+          "label": "Speech Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 16.0,
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "BMK 1203",
+            "hours": 3.0
+          },
+          {
+            "course": "BMK 2101",
+            "hours": 3.0
+          },
+          {
+            "course": "BRD 1208",
+            "hours": 3.0
+          },
+          {
+            "course": "ENG 1207",
+            "hours": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

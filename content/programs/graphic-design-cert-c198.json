@@ -1,0 +1,76 @@
+{
+  "title": "Graphic Design",
+  "award": "Certificate",
+  "code": "GAD C198",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 36.0,
+  "description": "The Graphic Design certificate provides students with foundational skills in visual communication, digital design, and layout for print and web-based media. Students will learn design principles, typography, image editing, and industry-standard software while developing a portfolio of professional work. This certificate prepares students for entry-level positions in graphic design, marketing support, and digital media production or for further study in related degree programs.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "ART 1113",
+          "hours": 3.0
+        },
+        {
+          "course": "ART 1114",
+          "hours": 3.0
+        },
+        {
+          "course": "ART 1117",
+          "hours": 3.0
+        },
+        {
+          "course": "ART 1181",
+          "hours": 3.0
+        },
+        {
+          "course": "ENG 1111",
+          "hours": 3.0
+        },
+        {
+          "course": "GAD 1211",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "any": [
+            "ART 2112",
+            "GAD 2225"
+          ]
+        },
+        {
+          "course": "GAD 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "GAD 2230",
+          "hours": 3.0
+        },
+        {
+          "course": "MTH 1201",
+          "hours": 3.0
+        },
+        {
+          "label": "General Education Math SOC 2101 Principles of Sociology",
+          "credits": 3.0
+        },
+        {
+          "any": [
+            "SPE 1101",
+            "SPE 1111"
+          ]
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

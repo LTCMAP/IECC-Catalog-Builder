@@ -1,0 +1,94 @@
+{
+  "title": "Turf and Landscape Design",
+  "award": "Certificate",
+  "code": "AGB C116",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 29.0,
+  "description": "The Turf and Landscape Design certificate is designed for individuals specifically interested in training for the horticulture/lawn care industry. It will also serve the students of the Agricultural Technologies program (AAS degree) by increasing their marketability through cross-training within the agricultural field.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "AGR 1111",
+          "hours": 4.0
+        },
+        {
+          "course": "AGR 1112",
+          "hours": 4.0
+        },
+        {
+          "course": "AGR 1221",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1261",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "AGR 1213",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "AGR 1215",
+          "hours": 2.0
+        },
+        {
+          "course": "AGR 1262",
+          "hours": 2.0
+        },
+        {
+          "course": "HRT 1208",
+          "hours": 3.0
+        },
+        {
+          "label": "Elective",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "option_groups": {
+    "title": "Recommended Electives",
+    "groups": [
+      {
+        "name": "",
+        "items": [
+          {
+            "course": "AGP 2243",
+            "hours": 2.0
+          },
+          {
+            "course": "AGR 1200",
+            "hours": 1.0
+          },
+          {
+            "course": "AGR 1215",
+            "hours": 2.0
+          },
+          {
+            "course": "WEL 1201",
+            "hours": 3.0
+          },
+          {
+            "course": "WEL 1203",
+            "hours": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

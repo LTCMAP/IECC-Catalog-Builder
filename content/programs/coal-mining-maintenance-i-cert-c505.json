@@ -1,0 +1,48 @@
+{
+  "title": "Coal Mining Maintenance I",
+  "award": "Certificate",
+  "code": "CMM1 C505",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 23.0,
+  "description": "The Coal Mining Maintenance I certificate program is designed to prepare students to fulfill specific job requirements in production-management and maintenance areas of various industries. Students who complete the certificate program should qualify for technical-level positions in industries in maintenance and/or production-management. Typical job titles would include electrician, repairman, mine manager, mine examiner, section foreman, fluid power technician, and maintenance technician.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "CMT 1200",
+          "hours": 3.0
+        },
+        {
+          "course": "CMT 2230",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2250",
+          "hours": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "CMT 2210",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2240",
+          "hours": 4.0
+        },
+        {
+          "course": "CMT 2260",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

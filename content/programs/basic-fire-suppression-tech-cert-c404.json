@@ -1,0 +1,67 @@
+{
+  "title": "Basic Fire Suppression Tech",
+  "award": "Certificate",
+  "code": "FIRES C404",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 20.5,
+  "description": "",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EPF 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "EPF 1205",
+          "hours": 1.0
+        },
+        {
+          "course": "EPF 1208",
+          "hours": 4.0
+        },
+        {
+          "course": "EPF 1209",
+          "hours": 4.0
+        },
+        {
+          "course": "EPH 1200",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "EMA 1200",
+          "hours": 2.0
+        },
+        {
+          "course": "EPF 1219",
+          "hours": 1.0
+        },
+        {
+          "course": "EPF 1600",
+          "hours": 0.5
+        },
+        {
+          "course": "EPH 1201",
+          "hours": 3.0
+        },
+        {
+          "course": "EPM 1200",
+          "hours": 0.5
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    "State/FEMA certifications accepted."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

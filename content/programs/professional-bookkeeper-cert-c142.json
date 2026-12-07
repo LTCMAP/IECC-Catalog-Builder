@@ -1,0 +1,48 @@
+{
+  "title": "Professional Bookkeeper",
+  "award": "Certificate",
+  "code": "ACT C142",
+  "group": "cte",
+  "campuses": [
+    "OCC"
+  ],
+  "stated_total": 18.0,
+  "description": "The Professional Bookkeeper certificate will prepare individuals for high demand accounting and bookkeeping jobs. Today’s professional bookkeeper is part accountant, tax resource, and financial analyst. Bookkeeping, accounting, and auditing clerks constitute a vast occupational area, and therefore the job outlook is substantial. This specialized certificate will also prepare individuals for entrepreneurial companies and jobs.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "ACC 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "ACC 2101",
+          "hours": 3.0
+        },
+        {
+          "course": "ACC 2241",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ACC 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "ACC 2102",
+          "hours": 3.0
+        },
+        {
+          "course": "DAP 1201",
+          "hours": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

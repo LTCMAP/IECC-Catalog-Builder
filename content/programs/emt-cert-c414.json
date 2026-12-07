@@ -1,0 +1,23 @@
+{
+  "title": "EMT",
+  "award": "Certificate",
+  "code": "PARA C414",
+  "group": "cte",
+  "campuses": [
+    "FCC"
+  ],
+  "stated_total": 9.0,
+  "description": "This program provides the knowledge and skills required to provide pre-hospital care and function as an entry-level Emergency Medical Technician (EMT) in accordance with the standards established by the National Highway Traffic Safety Administration and the Illinois Department of Public Health. Topics include National Emergency Medical Services (EMS) foundation standards, anatomy and physiology, medical terminology, pathophysiology, life span development, public health, pharmacology, airway management, respiration, artificial ventilation, patient assessment, medicine, shock and resuscitation, trauma, special patient populations, and EMS operations. Completion of this program should prepare the student for both the cognitive and psychomotor requirements of the National Registry of Emergency Medical Technician (NREMT) exam and the Illinois Department of Public Health (IDPH) Emergency Medical Technician Basic Exam. Students planning to submit an examination request and subsequent licensures will be required to meet eligibility requirements of NREMT, IDPH, and relative agencies. *Program prerequisite includes a current American Heart Association BLS Provider certification.*",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "EPM 1202",
+          "hours": 9.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

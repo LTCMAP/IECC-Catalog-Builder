@@ -1,0 +1,145 @@
+{
+  "title": "Radio/TV and Digital Media",
+  "award": "Associate in Applied Science",
+  "code": "RADIO D255",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 68.0,
+  "description": "Graduates of this program should qualify for employment opportunities in commercial and public broadcasting or other related areas of mass communications. Typical entry-level job titles include editor, announcer, newscaster, account executive, sportscaster, producer, writer, traffic manager, public affairs director, and many others. Students completing the program should be able to demonstrate the following: knowledge of broadcast station operations, understanding of FCC rules and regulations, ability to operate all types of professional broadcasting equipment and software, and ability to demonstrate fundamental on-air and production skills.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "BRD 1101",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1202",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1210",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1215",
+          "hours": 3.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ],
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "BRD 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1204",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1208",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 1211",
+          "hours": 3.0
+        },
+        {
+          "course": "ENG 1207",
+          "hours": 3.0
+        },
+        {
+          "label": "Math/Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "BRD 2220",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "BMK 1203",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2210",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2212",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2217",
+          "hours": 3.0
+        },
+        {
+          "label": "Social Science Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        },
+        {
+          "label": "Humanities Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "BRD 2211",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "BRD 2221",
+          "hours": 2.0
+        },
+        {
+          "course": "JLM 1111",
+          "hours": 3.0
+        },
+        {
+          "label": "Speech Gen Ed Elective",
+          "credits": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 15.0,
+  "footnotes": [
+    "*One of these courses must satisfy the IECC human diversity requirement.",
+    "Students enrolled in BRD 1210, 1211, 2210, 2211 (Applied Broadcasting) must also be enrolled in a 3-hour broadcasting class during that semester."
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

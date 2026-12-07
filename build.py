@@ -52,6 +52,7 @@ def main() -> int:
     ap.add_argument("--no-book", action="store_true", help="Skip the full-catalog PDF")
     ap.add_argument("--update-trustees", action="store_true", help="Copy the trustees list from iecc.edu into content/board.json")
     ap.add_argument("--no-web-checks", action="store_true", help="Skip checking iecc.edu (offline or test runs)")
+    ap.add_argument("--update-web-sources", action="store_true", help="Save the current website text for every source in content/sources/source-map.csv (after reviewing changes)")
     ap.add_argument("--site", default=cfg.get("site"), help="Publish folder for the digital catalog + Drupal feeds (e.g. a network share or Git repo)")
     ap.add_argument("--freeze", action="store_true", help="Also write this year's edition of record (once; never overwritten)")
     ap.add_argument("--site-url", default=cfg.get("site_url", ""), help="Public URL of the publish folder, used in feed links")
@@ -79,6 +80,16 @@ def main() -> int:
         for sev, rule, code, msg in _tr:
             trustee_findings.append((sev, rule, code, msg))
         print("Trustees: " + ("matches iecc.edu" if not _tr else f"{len(_tr)} item(s) to review (see report)"))
+    # Catalog text kept on iecc.edu (content/sources/source-map.csv): flag website changes since the last review
+    web_findings, web_sources = [], []
+    if not a.no_web_checks and (content / "sources" / "source-map.csv").exists():
+        from catalog_builder.websources import check as check_web, DEFAULT_BASE
+        _cat = json.loads((content / "catalog.json").read_text(encoding="utf-8"))
+        web_findings, web_sources = check_web(content, _cat, update=a.update_web_sources, base=_cat.get("web_base", DEFAULT_BASE))
+        _chg = sum(t["status"] == "changed" for t in web_sources)
+        _chk = sum(t["status"] in ("changed", "unchanged", "saved") for t in web_sources)
+        print(f"Website sources: {_chk} checked" + (f", {_chg} changed on iecc.edu (see report)" if _chg else "")
+              + (" (saved)" if a.update_web_sources else ""))
 
 
     # Rebuild when the export, the template content, or the trustee check result changes
@@ -87,10 +98,11 @@ def main() -> int:
         for f in sorted(p for p in content.rglob("*") if p.is_file()):
             h.update(str(f.relative_to(content)).encode()); h.update(f.read_bytes())
     h.update(json.dumps(trustee_findings).encode())
+    h.update(json.dumps(web_findings).encode())
     digest = h.hexdigest()
     state = json.loads(state_file.read_text()) if state_file.exists() else {}
     if a.only_if_changed and state.get("sha256") == digest:
-        print("Export, content and trustees unchanged since last build. Nothing to do.")
+        print("Export, content, trustees and website sources unchanged since last build. Nothing to do.")
         return 0
 
     built_at = datetime.now().strftime("%B %d, %Y %I:%M %p").replace(" 0", " ")
@@ -105,6 +117,7 @@ def main() -> int:
     print(f"Loaded {len(courses)} courses from {export.name}")
     findings = run_checks(courses, meta, prefixes, print_cmp)
     findings += [Finding(*t) for t in trustee_findings]
+    findings += [Finding(*t) for t in web_findings]
 
     # Change detection against the previous snapshot
     snaps = out / "snapshots"
@@ -170,7 +183,7 @@ def main() -> int:
                 findings.append(Finding(sev, rule, code, msg))
 
     rpt = write_report(out / "report.html", findings=findings, changes=changes, meta=meta, n_courses=len(courses),
-                       built_at=built_at, export_name=export.name)
+                       built_at=built_at, export_name=export.name, web_sources=web_sources)
 
     # Marketing's shared folder: the files they review (IDML + script, PDF proof, report)
     if a.marketing_folder:

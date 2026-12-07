@@ -1,0 +1,64 @@
+{
+  "title": "Business Administration",
+  "award": "Certificate",
+  "code": "BUS C246",
+  "group": "cte",
+  "campuses": [
+    "FCC",
+    "LTC",
+    "OCC"
+  ],
+  "stated_total": 27.0,
+  "description": "The Business Administration certificate is designed to prepare students for entry-level positions and career advancement in a wide range of professional settings. Students build a strong foundation in core business functions, analytical thinking, and the effective use of workplace technologies, while also developing essential professional skills such as communication, collaboration, and career readiness. The program further prepares graduates to function effectively in team-based environments and to respond confidently to the changing demands of modern organizations. Graduates are prepared to pursue opportunities across diverse sectors including business, finance, education, government, and industry.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "ACC 2101",
+          "hours": 3.0
+        },
+        {
+          "course": "BUS 1101",
+          "hours": 3.0
+        },
+        {
+          "course": "DAP 1201",
+          "hours": 3.0
+        },
+        {
+          "any": [
+            "SPE 1101",
+            "SPE 1111"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "ACC 2102",
+          "hours": 3.0
+        },
+        {
+          "course": "BUS 2201",
+          "hours": 3.0
+        },
+        {
+          "course": "CIS 1278",
+          "hours": 3.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 3.0
+        },
+        {
+          "label": "Concentration Elective from Business Administration D186",
+          "credits": 3.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Networking",
+  "award": "Certificate",
+  "code": "TEL C480",
+  "group": "cte",
+  "campuses": [
+    "LTC"
+  ],
+  "stated_total": 8.0,
+  "description": "This micro-certificate is designed to help students gain experience in basic computer hardware, software, and networking as it relates to broadband technology. Students will learn to work with various types of computers, cabling, and networking equipment including installation, troubleshooting, and maintenance. Students also have the opportunity to take the industry recognized CompTIA IT Fundamentals certification test as part of this micro-certificate.",
+  "terms": [
+    {
+      "name": "Requirements",
+      "items": [
+        {
+          "course": "TEL 1202",
+          "hours": 4.0
+        },
+        {
+          "course": "TEL 1232",
+          "hours": 4.0
+        }
+      ]
+    }
+  ],
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}

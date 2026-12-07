@@ -1,0 +1,142 @@
+{
+  "title": "Diesel Equipment Technology",
+  "award": "Associate in Applied Science",
+  "code": "DIESL D535",
+  "group": "cte",
+  "campuses": [
+    "WVC"
+  ],
+  "stated_total": 69.5,
+  "description": "The major objective of this program is to develop competent diesel-power equipment technicians. The program combines concentrated study and work experience so that the student acquires a basic knowledge of science and mathematics, as well as a knowledge of the basic mechanical principles, and the high-technical skills needed for successful entry into the job market. The primary emphasis of this program is the development of mechanical skills, but education and training in parts department operation and management skills are also provided. Graduates of this program qualify for employment as farm, industrial, and truck equipment mechanics with specialization possible in diesel and/or gas engine repair, hydraulic system repair, power transmission repair, electrical system repair, air conditioning, and equipment assembly and handling. Students are required to provide a basic set of hand tools.",
+  "terms": [
+    {
+      "name": "First Semester",
+      "items": [
+        {
+          "course": "DEQ 1211",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 1212",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 1213",
+          "hours": 2.0
+        },
+        {
+          "course": "DEQ 1214",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 1215",
+          "hours": 3.0
+        },
+        {
+          "course": "WEL 1201",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "name": "Second Semester",
+      "items": [
+        {
+          "course": "DEQ 1221",
+          "hours": 4.0
+        },
+        {
+          "course": "DEQ 1222",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 2215",
+          "hours": 3.0
+        },
+        {
+          "course": "GEN 2297",
+          "hours": 3.0,
+          "gened": true
+        },
+        {
+          "label": "MTH 1201 or College Level Math",
+          "credits": 3.0,
+          "gened": true
+        },
+        {
+          "any": [
+            "BUS 1104",
+            "PSY 1101"
+          ],
+          "gened": true,
+          "diversity": true
+        }
+      ]
+    },
+    {
+      "name": "Summer Semester",
+      "items": [
+        {
+          "course": "DEQ 2236",
+          "hours": 3.5
+        }
+      ]
+    },
+    {
+      "name": "Third Semester",
+      "items": [
+        {
+          "course": "AUM 2250",
+          "hours": 2.0
+        },
+        {
+          "course": "DEQ 2232",
+          "hours": 4.0
+        },
+        {
+          "course": "DEQ 2243",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 2249",
+          "hours": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Fourth Semester",
+      "items": [
+        {
+          "course": "DEQ 2234",
+          "hours": 3.0
+        },
+        {
+          "course": "DEQ 2241",
+          "hours": 2.0
+        },
+        {
+          "course": "DEQ 2242",
+          "hours": 4.0
+        },
+        {
+          "course": "DEQ 2244",
+          "hours": 1.0
+        },
+        {
+          "any": [
+            "ENG 1111",
+            "ENG 1201"
+          ],
+          "gened": true
+        },
+        {
+          "course": "PHI 2111",
+          "hours": 3.0,
+          "gened": true
+        }
+      ]
+    }
+  ],
+  "gened_hours": 15.0,
+  "_source": "Imported from the 2027-2028 draft catalog. List course codes only; titles and credits come from FileMaker."
+}
