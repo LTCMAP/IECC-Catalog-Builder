@@ -50,20 +50,33 @@ def _nav(pages: list[dict], current: str) -> str:
     return f'<nav class="side" id="side" aria-label="Catalog sections"><ol>{"".join(items)}</ol></nav>'
 
 
-def _shell(ed: dict, title: str, body: str, nav: str, file: str, wide: bool = False) -> str:
+REL_URL = re.compile(r'\b(href|src)="(?!https?:|#|/|mailto:|tel:|data:|javascript:)')
+
+
+def _shell(ed: dict, title: str, body: str, nav: str, file: str, wide: bool = False, root: str = "",
+           description: str = "", body_class: str = "") -> str:
+    """root = "../" for pages one folder down (programs/), so every relative link still points at the edition."""
+    page = _shell_page(ed, title, body, nav, file, wide, description, body_class)
+    if not root:
+        return page
+    page = page.replace('"root": ""', f'"root": "{root}"', 1)
+    return REL_URL.sub(lambda m: f'{m.group(1)}="{root}', page)
+
+
+def _shell_page(ed: dict, title: str, body: str, nav: str, file: str, wide: bool, description: str, body_class: str) -> str:
     pdf = '<a class="btn ghost" href="catalog.pdf" download>PDF</a>' if ed["has_pdf"] else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · {esc(ed["year"])} Academic Catalog · {esc(ed["district"])}</title>
-<meta name="description" content="{esc(ed["year"])} Academic Catalog, {esc(ed["district"])}: programs, courses, policies and academic information.">
+<meta name="description" content="{esc(description or (ed["year"] + " Academic Catalog, " + ed["district"] + ": programs, courses, policies and academic information."))}">
 {'' if ed["kind"] == "current" else f'<link rel="canonical" href="../current/{file}">' if ed.get("canonical") else ''}
 <link rel="stylesheet" href="assets/site.css">
-<script>window.IECC_EDITION={json.dumps({"kind": ed["kind"], "year": ed["year"], "slug": ed["slug"], "built": ed["built"], "record": ed.get("record", "")})};</script>
+<script>window.IECC_EDITION={json.dumps({"kind": ed["kind"], "year": ed["year"], "slug": ed["slug"], "built": ed["built"], "record": ed.get("record", ""), "root": "", "path": file})};</script>
 <script src="../catalog-years.js" defer onerror="this.remove()"></script>
 <script src="addenda.js" defer></script>
 <script src="search-index.js" defer></script>
 <script src="assets/site.js" defer></script>
-</head><body>
+</head><body{f' class="{body_class}"' if body_class else ''}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="bar">
   <button class="menu" aria-controls="side" aria-expanded="false" aria-label="Sections menu"><span></span><span></span><span></span></button>
@@ -79,6 +92,93 @@ def _shell(ed: dict, title: str, body: str, nav: str, file: str, wide: bool = Fa
 <footer class="foot"><div>{esc(ed["district"])} · {esc(ed["year"])} Academic Catalog · Built {esc(ed["built"])}</div>
 <div><a href="addenda.html">Addenda</a>{' · <a href="catalog.pdf">Printable PDF</a>' if ed["has_pdf"] else ''} · <a href="{esc(ed["url_full"])}">iecc.edu/catalog</a></div></footer>
 </body></html>"""
+
+
+# ------------------------------------------------------------------ program pages (programs/<name>.html)
+PROG_RE = re.compile(r'<section class="program" id="([^"]+)">(.*?)</section>', re.S)
+
+
+def _tag(h: str, cls: str, tag: str = "div") -> str:
+    m = re.search(rf'<{tag} class="{cls}">(.*?)</{tag}>', h, re.S)
+    return m.group(1) if m else ""
+
+
+def _program_list(pages: list[dict]) -> list[dict]:
+    """Every program section in the catalog, with a friendly file name: programs/radiography.html."""
+    out, used = [], {}
+    for p in pages:
+        for pid, inner in PROG_RE.findall(p.get("html") or ""):
+            title = html.unescape(re.sub(r"<[^>]+>", "", _tag(inner, "", "h2") or re.search(r"<h2>(.*?)</h2>", inner, re.S).group(1))).strip()
+            kicker = html.unescape(re.sub(r"<[^>]+>", "", _tag(inner, "kicker")))
+            award, _, mm = kicker.partition(" · ")
+            code = html.unescape(re.sub(r"<[^>]+>", "", re.search(r'<span class="code">(.*?)</span>', inner).group(1))) if '<span class="code">' in inner else ""
+            out.append({"id": pid, "inner": inner, "section": p["file"], "section_title": p["title"], "title": title,
+                        "award": award.strip(), "mm": mm.strip(), "code": code})
+            used.setdefault(slug(title), []).append(out[-1])
+    for name, same in used.items():
+        for pr in same:  # two programs with one name (a degree and a certificate): add the award or the code
+            pr["slug"] = name if len(same) == 1 else slug(f"{pr['title']} {pr['award'] if len({x['award'] for x in same}) == len(same) else pr['code']}")
+            pr["file"] = f"programs/{pr['slug']}.html"
+            pr["alias"] = f"programs/{slug(pr['code'])}.html" if pr["code"] else ""
+    nums: dict[str, list] = {}
+    for pr in out:  # programs/c276.html too, like iecc.edu's prog_id=C276, when the number is unique
+        if pr["code"]:
+            nums.setdefault(pr["code"].split()[-1].lower(), []).append(pr)
+    for n, same in nums.items():
+        if len(same) == 1:
+            same[0]["alias2"] = f"programs/{slug(n)}.html"
+    return out
+
+
+def _program_page(pr: dict, ed: dict, siblings: list[dict], fix) -> tuple[str, str]:
+    inner = fix(pr["inner"])
+    meta = _tag(inner, "meta")
+    camp = re.search(r'<span class="camp".*?</span>', meta, re.S)
+    offered = re.sub(r"<[^>]+>", "", re.split(r"</span>", meta)[-2] if meta.count("</span>") >= 3 else "").strip()
+    desc = _tag(inner, "desc", "p")
+    rest = inner[inner.find('<div class="terms">'):] if '<div class="terms">' in inner else ""
+    total = re.search(r'<div class="total"><span>Total credit hours</span><b>([^<]*)</b>', inner)
+    ge = re.search(r"General Education Hours \(([\d.]+)\)", inner)
+    n_coll = len(re.findall(r'<i class="on ', meta))
+    stats = [(total.group(1) if total else "", "credit hours")]
+    sems = len(re.findall(r'<div class="th"><span>[^<]*Semester', inner))
+    if sems:
+        stats.append((str(sems), "semester" + ("s" if sems != 1 else "")))
+    if ge:
+        stats.append((ge.group(1), "Gen Ed hours"))
+    if n_coll:
+        stats.append((str(n_coll), "college" + ("s" if n_coll != 1 else "")))
+    stat_html = "".join(f'<div><b>{esc(v)}</b><span>{esc(l)}</span></div>' for v, l in stats if v)
+    mm_link = f'<a href="programs.html?mm={slug(pr["mm"])}">{esc(pr["mm"])}</a> <span aria-hidden="true">›</span> ' if pr["mm"] else ""
+    tips = []
+    if "<sup" in rest:
+        tips.append("Small numbers after a course point to the notes under the plan.")
+    if "V = variable credit" in rest:
+        tips.append("A <b>V</b> before the hours means the course is variable credit.")
+    tips.append("Select a course code to read its description.")
+    howto = f'<p class="howto-read">{" ".join(tips)}</p>'
+    more = ""
+    others = [o for o in siblings if o is not pr][:12]
+    if others:
+        more = (f'<section class="prog-more"><h2>More {esc(pr["mm"] or pr["section_title"])} programs</h2><ul>'
+                + "".join(f'<li><a href="{o["file"]}"><b>{esc(o["title"])}</b><span>{esc(o["award"])}{" · " + esc(o["code"]) if o["code"] else ""}</span></a></li>' for o in others)
+                + "</ul></section>")
+    body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="programs.html">Programs</a> <span aria-hidden="true">›</span> {mm_link}<span aria-current="page">{esc(pr["title"])}</span></nav>'
+            f'<section class="prog-hero" id="{pr["id"]}">'
+            f'<p class="kicker">{esc(pr["award"])}</p><h1>{esc(pr["title"])}</h1>'
+            f'<div class="meta">{f"<span class=code>{esc(pr["code"])}</span>" if pr["code"] else ""}{camp.group(0) if camp else ""}<span>{esc(offered)}</span></div>'
+            f'<div class="stats">{stat_html}</div>'
+            f'<div class="actions"><button type="button" class="btn copyurl">Copy link</button><button type="button" class="btn ghost" onclick="window.print()">Print</button>'
+            f'<a class="btn ghost" href="{pr["section"]}#{pr["id"]}">See it in the catalog</a></div></section>'
+            + (f'<section class="prog-about"><h2>About this program</h2><p>{desc}</p></section>' if desc else "")
+            + f'<section class="prog-plan program"><h2>{"Courses, semester by semester" if sems > 1 else "Courses"}</h2>{howto}{rest}</section>{more}')
+    description = f'{pr["title"]} ({pr["award"]}) at {ed["district"]}: courses by semester, credit hours and where it is offered.'
+    return body, description
+
+
+def _redirect(target: str) -> str:
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={target}">'
+            f'<link rel="canonical" href="{target}"><title>Redirecting…</title></head><body><a href="{target}">Continue to the program page</a></body></html>')
 
 
 # ------------------------------------------------------------------ build
@@ -134,6 +234,17 @@ def build_site(courses: list[Course], prefixes: dict, parts: dict, out_dir: Path
         anchor_page[f"c-{c.prefix}{c.number}"] = "courses.html"
     known = {c.code for c in courses}
 
+    programs = _program_list(pages)
+    prog_file = {pr["id"]: pr["file"] for pr in programs}
+    for p in pages:  # section pages point at the program pages; the index links straight to them
+        if p.get("html"):
+            h = re.sub(r'<section class="program" id="([^"]+)">',
+                       lambda m: f'<section class="program" id="{m.group(1)}" data-page="{prog_file[m.group(1)]}">' if m.group(1) in prog_file else m.group(0), p["html"])
+            if p["file"] == "programs.html":
+                h = re.sub(r'<a class="pg" href="#([^"]+)"',
+                           lambda m: f'<a class="pg" data-prog="{m.group(1)}" href="{prog_file[m.group(1)]}"' if m.group(1) in prog_file else m.group(0), h)
+            p["html"] = h
+
     def fix_links(h: str, file: str) -> str:
         h = HREF_RE.sub(lambda m: f'href="{anchor_page[m.group(1)]}#{m.group(1)}"' if anchor_page.get(m.group(1), file) != file else m.group(0), h)
         h = h.replace('<a class="pg" href=', '<a class="pg" aria-label="Program page" href=')
@@ -169,16 +280,28 @@ def build_site(courses: list[Course], prefixes: dict, parts: dict, out_dir: Path
             search.append({"t": p["title"], "k": "Section", "u": file})
             for t, a in p.get("subs") or []:
                 search.append({"t": t, "k": p["title"], "u": f"{file}#{a}"})
-    for pg in re.findall(r'<section class="program" id="([^"]+)">.*?<h2>(.*?)</h2>', "".join(p.get("html", "") for p in pages), re.S):
-        search.append({"t": html.unescape(pg[1]), "k": "Program", "u": f"{anchor_page.get(pg[0], 'programs.html')}#{pg[0]}"})
-    seen = {e["t"] for e in search if e["k"] == "Program"}
+    (out_dir / "programs").mkdir(exist_ok=True)
+    by_group: dict[str, list[dict]] = {}
+    for pr in programs:
+        by_group.setdefault(pr["mm"] or pr["section"], []).append(pr)
+    nav_prog = _nav(pages, "programs.html")
+    for pr in programs:
+        body, description = _program_page(pr, ed, by_group[pr["mm"] or pr["section"]], lambda h: fix_links(h, "programs/"))
+        (out_dir / pr["file"]).write_text(_shell(ed, pr["title"], body, nav_prog, pr["file"], root="../", description=description,
+                                                 body_class="prog-page"), encoding="utf-8")
+        if pr["alias"] and pr["alias"] != pr["file"]:  # programs/nur-d350.html -> programs/associate-degree-in-nursing.html
+            (out_dir / pr["alias"]).write_text(_redirect(pr["file"].split("/")[-1]), encoding="utf-8")
+        if pr.get("alias2") and pr["alias2"] not in (pr["file"], pr["alias"]) and pr["alias2"] not in prog_file.values():
+            (out_dir / pr["alias2"]).write_text(_redirect(pr["file"].split("/")[-1]), encoding="utf-8")
+        search.append({"t": pr["title"], "k": f"Program · {pr['award']}{' · ' + pr['code'] if pr['code'] else ''}", "u": pr["file"], "x": pr["mm"]})
+    seen = {e["t"] for e in search if e["k"].startswith("Program")}
     for mm_id, mm_title, rows in re.findall(r'<div class="mm"><h2 id="([^"]+)">(.*?) <span.*?<tbody>(.*?)</tbody>', parts.get("program_index", ""), re.S):
         for t, ty, code, pg in re.findall(r'<tr><td class="t">(.*?)</td><td class="d">.*?</td><td class="ty">(.*?)</td><td class="cd">(.*?)</td>.*?<td class="p">(.*?)</td></tr>', rows, re.S):
             title = html.unescape(t)
             if title in seen:
                 continue
-            m = re.search(r'href="#([^"]+)"', pg)
-            url = f"{anchor_page.get(m.group(1), 'programs.html')}#{m.group(1)}" if m else f"programs.html#{mm_id}"
+            m = re.search(r'data-prog="([^"]+)"', pg) or re.search(r'href="#([^"]+)"', pg)
+            url = prog_file.get(m.group(1)) or f"{anchor_page.get(m.group(1), 'programs.html')}#{m.group(1)}" if m else f"programs.html#{mm_id}"
             search.append({"t": title, "k": f"Program · {html.unescape(ty)} · {code}", "u": url, "x": html.unescape(mm_title)})
     for p_, cs in groups.items():
         search.append({"t": subject_name(p_, prefixes), "k": f"Subject · {p_}", "u": f"courses.html#s-{p_}"})
@@ -196,7 +319,7 @@ def build_site(courses: list[Course], prefixes: dict, parts: dict, out_dir: Path
     shutil.copy2(ASSETS / "site.js", a / "site.js")
     if ed["has_pdf"]:
         shutil.copy2(pdf, out_dir / "catalog.pdf")
-    return {"pages": len(pages), "search": len(search), "slug": ed["slug"]}
+    return {"pages": len(pages), "programs": len(programs), "search": len(search), "slug": ed["slug"]}
 
 
 def _pager(pages, file):

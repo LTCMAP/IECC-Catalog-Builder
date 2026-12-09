@@ -40,11 +40,12 @@ def main() -> int:
     cfg_path = APP_DIR / "config.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig")) if cfg_path.exists() else {}
     # relative paths in config.json are relative to the folder that holds the exe / build.py
-    for _k in ("export", "out", "content", "site", "marketing_folder", "weasyprint"):
+    for _k in ("export", "program_export", "out", "content", "site", "marketing_folder", "weasyprint"):
         if cfg.get(_k) and not Path(cfg[_k]).is_absolute() and not str(cfg[_k]).startswith("\\\\"):
             cfg[_k] = str((APP_DIR / cfg[_k]).resolve())
     ap = argparse.ArgumentParser(description="Build IECC catalog outputs from a FileMaker export.")
     ap.add_argument("--export", default=cfg.get("export"), help="Path to the FileMaker XML export")
+    ap.add_argument("--program-export", default=cfg.get("program_export"), help="FileMaker program outline export (PRGM/PRGS/PRGC); without it, programs come from content/programs/*.json")
     ap.add_argument("--out", default=cfg.get("out", "out"), help="Output folder (can be a network share)")
     ap.add_argument("--only-if-changed", action="store_true", help="Skip the build if the export is unchanged")
     ap.add_argument("--no-pdf", action="store_true", help="Skip the PDF proof (faster)")
@@ -63,6 +64,8 @@ def main() -> int:
     a = ap.parse_args()
     from catalog_builder import pdfrender
     pdfrender.configure(cfg.get("weasyprint"))
+    from catalog_builder import book as _book
+    _book.configure_programs(a.program_export, HERE / "config")
     if not a.export:
         ap.error("No export given (use --export or config.json)")
 

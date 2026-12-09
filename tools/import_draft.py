@@ -207,7 +207,7 @@ def main(docx: Path, content: Path) -> None:
     learning = rest.split("**<span class=\"smallcaps\">Contents</span>**")[0]
     for name, text, title in (("mission-vision-values", mvv, "Mission · Vision · Values"), ("student-learning", learning, "Student Learning")):
         blocks = [b for b in convert(text, toc) if _plain(b.lstrip("# ")).lower() != title.lower()]
-        _write(sections_dir / f"{name}.md", title, blocks); written.append(name)
+        _write(sections_dir / f"{name}.md", title, [f"# {title}"] + blocks); written.append(name)  # front pages take their title from "# "
 
     cal = calendar_rows(front)
     if cal:

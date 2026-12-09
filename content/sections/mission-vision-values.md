@@ -1,5 +1,7 @@
 <!-- Mission · Vision · Values: imported from the 2027-2028 draft catalog. Edit freely; see docs/CONTENT-SOURCES.md for where each part of this text also lives (website, policy, FileMaker). -->
 
+# Mission · Vision · Values
+
 ## Mission
 
 Our mission is to deliver exceptional education and services to improve the lives of our students and to strengthen our communities.

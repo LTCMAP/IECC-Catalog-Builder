@@ -147,7 +147,9 @@ a { color: inherit; text-decoration: none; }
 .program .missing { color: #b42318; font-family: "Jost"; font-size: 7.5pt; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
 .program .total { margin-top: 12pt; display: flex; justify-content: space-between; align-items: center; border-top: 2.5pt solid var(--teal); padding-top: 5pt; font: 500 9pt "Jost"; letter-spacing: 0.08em; text-transform: uppercase; }
 .program .total b { font: 600 15pt "Jost"; color: var(--teal-dark); }
-.program .notes { font-size: 8.6pt; color: var(--muted); margin-top: 6pt; }
+.program .notes { font-size: 8.6pt; color: var(--muted); margin: 6pt 0 0; padding: 0; list-style: none; }
+.program .notes li { margin: 1pt 0; }
+.program sup.note { font-size: 6.5pt; margin-left: 1pt; color: var(--ink, #000); }
 .program .options { margin-top: 14pt; break-inside: avoid; }
 .program .options h3 { font-size: 10pt; color: var(--teal-dark); margin: 0 0 6pt; }
 .program .options .groups { display: flex; gap: 0.2in; }

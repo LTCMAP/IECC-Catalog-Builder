@@ -68,6 +68,32 @@ From source: Python 3.10+, `pip install -r requirements.txt`, then `python build
 
 `catalog.json` (year, colleges, section list) · `sections/*.md` (section text; `{{policy 500.4}}` pulls a Board policy) · `calendar.csv` · `programs/` (registry + program requirement files) · `policies/` (Board Policy Manual register) · `board.json` (trustees, checked against iecc.edu every build) · `sources/source-map.csv` (where every piece of catalog text comes from: Drupal node, FileMaker, policy or written; website parts are checked every build, see `docs/CONTENT-SOURCES.md`) · `addenda/<year>.csv` (approved addenda).
 
+## Sharing links (digital catalog)
+
+Every program, course and section can be linked to directly, and filtered views keep their settings in the address,
+like my.iecc.edu/metamajors/?v=all. Each program, course and section heading has a **Copy link** button.
+
+| Link | Shows |
+|---|---|
+| `programs.html?v=all` | All programs by meta major |
+| `programs.html?mm=health-professions&campus=WVC&type=certificate&q=nurse` | Programs filtered (any mix of meta major, campus, type, keyword) |
+| `programs.html?p=MEDIA-D251` | One program on its own (program code with a dash) |
+| `courses.html?subject=WEL&campus=LTC&q=mig` | Courses filtered by subject, campus and keyword |
+| `courses.html?course=ENG-1111` | One course on its own |
+| `admission.html#admission-readmission` | A section heading |
+
+Links work in every edition: `/catalog/current/…` always shows the latest catalog, `/catalog/2026-27/…` the frozen
+edition. Switching years keeps the filters.
+
+
+### Program pages
+
+Every program also gets its own student-friendly page in `programs/`, named after the program:
+`my.iecc.edu/catalog/current/programs/welding.html`. Short links forward to it: `programs/weld-c276.html`
+and, when the number is unique, `programs/c276.html` (like iecc.edu's `prog_id=C276`). Older `?p=WELD-C276`
+links forward there too. The page has the overview, credit hours, Gen Ed hours, colleges, the courses with
+their notes and footnotes, and other programs in the same meta major.
+
 ## Checks performed
 
 Errors: missing descriptions, placeholder text, duplicate or invalid codes, trustee list differs from iecc.edu, deleted policies referenced.

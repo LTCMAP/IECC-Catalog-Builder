@@ -115,94 +115,127 @@ class ProgramIssues(list):
     pass
 
 
-def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: dict | None = None) -> tuple[str, float]:
+NOTE_TEXT = {  # FileMaker GLOB_NOTE_2/3; note 1 prints the program's Gen Ed hours. catalog.json "note_text" overrides.
+    "2": "This course satisfies the Human Diversity (HD) requirement \u2013 one HD course is required.",
+    "3": "This course satisfies the laboratory science requirement \u2013 one lab course is required.",
+}
+
+
+def _item_notes(it: dict) -> list[int]:
+    """FileMaker numbers: 1 Gen Ed, 2 Human Diversity, 3 lab science, 4+ program notes. Older files say gened/diversity."""
+    n = set(int(x) for x in it.get("notes", []))
+    if it.get("gened"):
+        n.add(1)
+    if it.get("diversity"):
+        n.add(2)
+    return sorted(n)
+
+
+def _sup(notes: list[int]) -> str:
+    return f'<sup class="note">{",".join(str(n) for n in notes)}</sup>' if notes else ""
+
+
+def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: dict | None = None, note_text: dict | None = None) -> tuple[str, float]:
     pid = f"prog-{slug(p['code'] + ' ' + p['title'])}"
-    marks_used = set()
+    used: set[int] = set()
+    any_variable = False
 
-    def course_cell(code: str, gened=False, diversity=False):
-        c = by_code.get(code)
-        sup = ("¹" if gened else "") + ("*" if diversity else "")
-        if sup:
-            marks_used.add("g" if gened else ""); marks_used.add("d" if diversity else "")
-        if not c:
-            issues.append(("warning", "Program uses course not in FileMaker", code, f"{p['title']} ({p['code']}) lists {code}, which isn't in the export."))
-            return f'<td class="c">{esc(code)}</td><td>{esc(code)} <span class="missing">not in FileMaker</span></td>', 0.0, False
-        t = f'{esc(c.title)}{f"<sup>{sup}</sup>" if sup else ""}'
-        return f'<td class="c">{esc(code)}</td><td>{t}</td>', c.credits, c.variable
+    def missing(code):
+        issues.append(("warning", "Program uses course not in FileMaker", code, f"{p['title']} ({p['code']}) lists {code}, which isn't in the export."))
 
-    def item_row(it) -> tuple[str, float]:
+    def item_row(it) -> tuple[str, float, list[int]]:
+        nonlocal any_variable
+        notes = _item_notes(it); used.update(notes); sup = _sup(notes)
         if "course" in it:
-            cells, cr, var = course_cell(it["course"], it.get("gened"), it.get("diversity"))
+            code = it["course"]; c = by_code.get(code)
+            if not c:
+                missing(code)
+                return f'<tr><td class="c">{esc(code)}</td><td>{esc(code)} <span class="missing">not in FileMaker</span>{sup}</td><td class="cr"></td></tr>', 0.0, notes
+            cr, var = c.credits, c.variable
             if var and it.get("hours") is not None:
                 cr = float(it["hours"])  # variable-credit course: the program says how many hours it takes
-            elif it.get("hours") is not None and abs(float(it["hours"]) - cr) > 0.01 and by_code.get(it["course"]):
-                issues.append(("warning", "Program credits differ from FileMaker", it["course"],
-                               f"{p['title']} ({p['code']}) lists {it['course']} for {float(it['hours']):g} hours; FileMaker has {cr:g}."))
-            return f"<tr>{cells}<td class='cr'>{'V' if var else ''}{cr:g}</td></tr>", cr
+            elif it.get("hours") is not None and abs(float(it["hours"]) - cr) > 0.01:
+                issues.append(("warning", "Program credits differ from FileMaker", code,
+                               f"{p['title']} ({p['code']}) lists {code} for {float(it['hours']):g} hours; FileMaker has {cr:g}."))
+            any_variable = any_variable or var
+            return f'<tr><td class="c">{esc(code)}</td><td>{esc(c.title)}{sup}</td><td class="cr">{"V" if var else ""}{cr:g}</td></tr>', cr, notes
         if "any" in it:
-            codes = it["any"]
             parts, crs, var = [], [], False
-            for k in codes:
+            for k in it["any"]:
                 c = by_code.get(k)
                 if not c:
-                    issues.append(("warning", "Program uses course not in FileMaker", k, f"{p['title']} ({p['code']}) lists {k}, which isn't in the export."))
-                sup = ("¹" if it.get("gened") else "") + ("*" if it.get("diversity") else "")
+                    missing(k)
                 title = esc(c.title) if c else '<span class="missing">not in FileMaker</span>'
-                parts.append(f"<b>{esc(k)}</b> {title}{f'<sup>{sup}</sup>' if sup else ''}")
+                parts.append(f"<b>{esc(k)}</b> {title}")
                 if c:
                     crs.append(c.credits); var = var or c.variable
             if len(set(crs)) > 1:
-                issues.append(("warning", "OR choices with different credits", " / ".join(codes), f"{p['title']}: alternatives carry {', '.join(f'{x:g}' for x in crs)} credits."))
+                issues.append(("warning", "OR choices with different credits", " / ".join(it["any"]), f"{p['title']}: alternatives carry {', '.join(f'{x:g}' for x in crs)} credits."))
             cr = max(crs) if crs else 0
-            if it.get("gened"): marks_used.add("g")
-            if it.get("diversity"): marks_used.add("d")
+            any_variable = any_variable or var
             joined = ' <span class="or">OR</span> '.join(parts)
-            return f"<tr><td class='c'>Choose</td><td>{joined}</td><td class='cr'>{'V' if var else ''}{cr:g}</td></tr>", cr
+            return f"<tr><td class='c'>Choose</td><td>{joined}{sup}</td><td class='cr'>{'V' if var else ''}{cr:g}</td></tr>", cr, notes
         if "label" in it:
-            return f"<tr class='slot'><td class='c'></td><td>{esc(it['label'])}</td><td class='cr'>{it.get('credits', 0):g}</td></tr>", float(it.get("credits", 0))
-        return "", 0.0
+            cr = float(it.get("credits", 0))
+            return f"<tr class='slot'><td class='c'></td><td>{esc(it['label'])}{sup}</td><td class='cr'>{cr:g}</td></tr>", cr, notes
+        return "", 0.0, notes
 
-    terms_html, total = [], 0.0
+    terms_html, total, ge_total = [], 0.0, 0.0
     for t in p.get("terms", []):
-        rows, sub = [], 0.0
+        rows, sub, ge = [], 0.0, 0.0
         for it in t["items"]:
-            r, cr = item_row(it); rows.append(r); sub += cr
-        total += sub
+            r, cr, notes = item_row(it); rows.append(r); sub += cr
+            if 1 in notes:
+                ge += cr
+        if t.get("ge_hours") is not None:  # FileMaker "Semester Gen Ed OverRide"
+            ge = float(t["ge_hours"])
+        total += sub; ge_total += ge
         terms_html.append(f'<div class="term"><div class="th"><span>{esc(t["name"])}</span><span>{sub:g} credit hours</span></div><table>{"".join(rows)}</table></div>')
     if p.get("stated_total") is not None and abs(p["stated_total"] - total) > 0.01:
         issues.append(("warning", "Program total differs", p["code"], f"{p['title']}: courses add up to {total:g} hours from FileMaker credits; the program says {p['stated_total']:g}."))
+    if 1 in used and p.get("gened_hours") is not None and abs(float(p["gened_hours"]) - ge_total) > 0.01:
+        issues.append(("warning", "Program Gen Ed hours differ", p["code"],
+                       f"{p['title']}: courses marked 1 add up to {ge_total:g} Gen Ed hours; the program says {float(p['gened_hours']):g}."))
 
     opts = ""
     if p.get("option_groups"):
         g = p["option_groups"]
         grps = []
         for grp in g["groups"]:
-            rows = []
-            for it in grp["items"]:
-                r, _ = item_row(it)
-                rows.append(r.replace("<td class='c'>Choose</td>", "<td class='c'>Choose</td>"))
-            grps.append(f'<div class="grp"><h4>{esc(grp["name"])}</h4><table>{"".join(rows)}</table></div>')
+            rows = [item_row(it)[0] for it in grp["items"]]
+            grps.append(f'<div class="grp">{f"<h4>{esc(grp["name"])}</h4>" if grp.get("name") else ""}<table>{"".join(rows)}</table></div>')
         opts = f'<div class="options"><h3>{esc(g["title"])}</h3><div class="groups">{"".join(grps)}</div></div>'
 
+    # footnotes, as FileMaker builds them: only the numbers this program uses
+    texts = {**NOTE_TEXT, **(note_text or {})}
+    numbered = {str(k): v for k, v in (p.get("footnotes_numbered") or {}).items()}
     notes = []
-    if "g" in marks_used:
-        gh = " ({} hours)".format(p["gened_hours"]) if p.get("gened_hours") else ""
-        notes.append("<sup>¹</sup> General education" + gh)
-    if "d" in marks_used:
-        notes.append("* Satisfies the IECC human diversity requirement")
-    notes.append("V = variable credit")
+    for n in sorted(used):
+        if n == 1:
+            hours = p.get("gened_hours") if p.get("gened_hours") is not None else ge_total
+            notes.append(f"<sup>1</sup> General Education Hours ({float(hours):g})")
+        elif str(n) in numbered:
+            notes.append(f"<sup>{n}</sup> {esc(numbered[str(n)])}")
+        elif str(n) in texts:
+            notes.append(f"<sup>{n}</sup> {esc(texts[str(n)])}")
+        else:
+            issues.append(("warning", "Program note without footnote text", p["code"],
+                           f"{p['title']} uses note {n}, but the program has no footnote {n}."))
+    if any_variable:
+        notes.append("V = variable credit")
     notes.extend(esc(n) for n in p.get("footnotes", []))
     camp = "".join(
         f'<i class="on {c}">{l}</i>' if c in p.get("campuses", []) else '<i aria-hidden="true"></i>' for c, l, _ in CAMPUSES
     )
     offered = ", ".join(n for c, _, n in CAMPUSES if c in p.get("campuses", []))
+    notes_html = "".join(f"<li>{n}</li>" for n in notes)
     return (f'<section class="program" id="{pid}">'
             f'<div class="kicker">{esc(p["award"])}{(" · " + esc((registry or {}).get(p["code"].split()[-1], {}).get("meta_major", ""))) if (registry or {}).get(p["code"].split()[-1], {}).get("meta_major") else ""}</div><h2>{esc(p["title"])}</h2>'
             f'<div class="meta"><span class="code">{esc(p["code"])}</span><span class="camp" aria-label="Offered at {esc(offered)}">{camp}</span><span>{esc(offered)}</span></div>'
             f'<p class="desc">{esc(p.get("description", ""))}</p>'
             f'<div class="terms">{"".join(terms_html)}</div>'
             f'<div class="total"><span>Total credit hours</span><b>{total:g}</b></div>'
-            f'<p class="notes">{" · ".join(notes)}</p>{opts}</section>'), total
+            f'{f"<ul class=notes>{notes_html}</ul>" if notes else ""}{opts}</section>'), total
 
 
 # ------------------------------------------------------------------ course section
@@ -258,6 +291,16 @@ def calendar_html(path: Path) -> tuple[str, int, list[tuple[str, str]]]:
 
 
 # ------------------------------------------------------------------ assemble
+PROGRAM_EXPORT: dict = {}
+
+
+def configure_programs(path: str | None, config_dir: Path) -> None:
+    """Use FileMaker's program export (PRGM/PRGS/PRGC) for program pages; see programs_fm.py."""
+    PROGRAM_EXPORT.clear()
+    if path:
+        PROGRAM_EXPORT.update(path=path, config_dir=str(config_dir))
+
+
 def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, logo: Path | None = None) -> tuple[str, dict]:
     cat = json.loads((content_dir / "catalog.json").read_text(encoding="utf-8"))
     by_code = {c.code: c for c in courses}
@@ -273,6 +316,19 @@ def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, lo
         text = expand_web((content_dir / name).read_text(encoding="utf-8"), content_dir, stats["issues"], name)
         return expand_trustees(expand(text, content_dir, policy_reg, stats["issues"], name), content_dir)
     programs = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((content_dir / "programs").glob("*.json"))]
+    if PROGRAM_EXPORT.get("path"):  # FileMaker program export: its programs replace the typed files with the same code
+        from . import programs_fm
+        fm_progs, fm_issues = programs_fm.load(Path(PROGRAM_EXPORT["path"]), Path(PROGRAM_EXPORT["config_dir"]))
+        typed = {p["code"]: p for p in programs}
+        for fp in fm_progs:
+            old_p = typed.get(fp["code"], {})
+            fp["group"] = fp.get("group") or old_p.get("group", "")
+            for k in ("option_groups", "footnotes"):
+                if k in old_p and k not in fp:
+                    fp[k] = old_p[k]
+            typed[fp["code"]] = fp
+        programs = list(typed.values())
+        stats["issues"].extend(fm_issues)
     _reg = content_dir / "programs" / "program-registry.csv"
     registry_by_code = {}
     if _reg.exists():
@@ -332,7 +388,7 @@ def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, lo
                 parts.append(f'<div class="prose">{body}</div>')
             group = [p for p in programs if p.get("group") == s.get("program_group")]
             for p in group:
-                h, _ = render_program(p, by_code, stats["issues"], registry_by_code)
+                h, _ = render_program(p, by_code, stats["issues"], registry_by_code, cat.get("note_text"))
                 parts.append(h); stats["programs"] += 1
                 subs.append((f'{p["title"]} ({p["award"]})', f"prog-{slug(p['code'] + ' ' + p['title'])}"))
             if not group:

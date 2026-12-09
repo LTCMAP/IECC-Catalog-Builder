@@ -1,0 +1,21 @@
+{
+  "_about": "Maps what the builder needs to the field names in FileMaker's program outline export (one row per PRGC course row, with PRGS and PRGM fields through the relationships). Change the right-hand names to match the export; leave out anything FileMaker doesn't have.",
+  "program_code": "PRGM::PRGM_CODE",
+  "program_prefix": "PRGM::PRGM_PREFIX",
+  "program_title": "PRGM::PRGM_TITLE",
+  "program_type": "PRGM::PRGM_TYPE",
+  "program_overview": "PRGM::PRGM_OVERVIEW",
+  "program_total": "PRGM::PRGM_TOTAL",
+  "program_ge_hours": "PRGM::PRGM_GE_HOURS",
+  "program_footnotes": "PRGM::PRGM_FOOTNOTES",
+  "semester_name": "PRGS::PRGS_NAME",
+  "semester_order": "PRGS::PRGS_ORDER",
+  "semester_ge_override": "PRGS::PRGS_GE_HOURS_OR",
+  "row_order": "PRGC_ORDER",
+  "row_course": "PRGC_SUBNUM",
+  "row_label": "PRGC_LABEL",
+  "row_credits": "PRGC_CREDITS",
+  "row_or": "PRGC_OR",
+  "row_notes": "PRGC_NOTES_ALL",
+  "row_variable": "PRGC_VARIABLE"
+}

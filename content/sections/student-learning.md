@@ -1,5 +1,7 @@
 <!-- Student Learning: imported from the 2027-2028 draft catalog. Edit freely; see docs/CONTENT-SOURCES.md for where each part of this text also lives (website, policy, FileMaker). -->
 
+# Student Learning
+
 ## Institutional Learning Goals
 
 Illinois Eastern Community Colleges provide students an equitable and inclusive education by building a foundation of values, attitudes, and skills necessary to become responsible and concerned citizens and lifelong learners possessing the ability to think critically, communicate effectively, and solve problems in a diverse global society.
