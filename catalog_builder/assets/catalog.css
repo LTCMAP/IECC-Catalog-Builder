@@ -240,3 +240,5 @@ a { color: inherit; text-decoration: none; }
 .program-index td.p { text-align: right; font: 500 8pt "Jost"; width: 0.35in; }
 .program-index a.pg::after { content: target-counter(attr(href), page); color: var(--teal-dark); }
 .program-index .pg.none { color: var(--grey); }
+.program .term tr.rownote td { font-size: 8pt; color: var(--muted); font-style: italic; }
+.program .term tr.rowhead td { font-weight: 700; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; }

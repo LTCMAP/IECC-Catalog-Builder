@@ -41,3 +41,18 @@ catalog-builder --export C:\Catalog\FM\crsm.xml --program-export C:\Catalog\FM\p
 or `"program_export"` in `config.json`. A program in the export replaces the JSON file with the same code; JSON-only programs stay. `option_groups` from a JSON file carry over until FileMaker has them.
 
 `tests/sample-program-export.xml` is a made-up example of the layout.
+
+## Three-file export (PRGM.mer, PRGS.mer, PRGC.mer)
+
+The builder also reads FileMaker's three "Merge" exports directly. Put `PRGM.mer`, `PRGS.mer` and `PRGC.mer`
+in one folder and point `--program-export` (or `"program_export"` in `config.json`) at the folder.
+Keep these files out of Git, like the course export.
+
+- Programs with `PRGM_STATUS` other than `Y` are left out.
+- Semesters join on `PRGS_PRGM_ID` = `PRGM_ID`; course rows join on `PRGC_PRGS_ID` = `PRGS_ID`.
+- `PRGC_OR` = `YES` marks a row that is an alternative to the row **after** it.
+- A course row with no hours is one choice in a pick-list: it prints without hours and isn't added up.
+- `NOTE:` rows print as notes inside the semester; rows like `LIFE SCIENCES:` print as sub-headings.
+- Semester hours come from `PRGS_CREDIT_HOURS` (0 = a list to choose from), the total from `PRGS_CREDIT_HOURS_TOTAL`.
+- Gen Ed hours and footnotes 2+ are read from `PRGM_FOOTNOTES`.
+- `PRGM_DESC` keeps its paragraphs and bold text.

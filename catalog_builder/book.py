@@ -152,6 +152,8 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
                 missing(code)
                 return f'<tr><td class="c">{esc(code)}</td><td>{esc(code)} <span class="missing">not in FileMaker</span>{sup}</td><td class="cr"></td></tr>', 0.0, notes
             cr, var = c.credits, c.variable
+            if it.get("count") is False:  # one choice in a pick-list: shown without hours, not added up
+                return f'<tr class="opt"><td class="c">{esc(code)}</td><td>{esc(c.title)}{sup}</td><td class="cr"></td></tr>', 0.0, notes
             if var and it.get("hours") is not None:
                 cr = float(it["hours"])  # variable-credit course: the program says how many hours it takes
             elif it.get("hours") is not None and abs(float(it["hours"]) - cr) > 0.01:
@@ -172,12 +174,18 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
             if len(set(crs)) > 1:
                 issues.append(("warning", "OR choices with different credits", " / ".join(it["any"]), f"{p['title']}: alternatives carry {', '.join(f'{x:g}' for x in crs)} credits."))
             cr = max(crs) if crs else 0
+            if it.get("hours") is not None:
+                cr = float(it["hours"])
             any_variable = any_variable or var
             joined = ' <span class="or">OR</span> '.join(parts)
             return f"<tr><td class='c'>Choose</td><td>{joined}{sup}</td><td class='cr'>{'V' if var else ''}{cr:g}</td></tr>", cr, notes
         if "label" in it:
             cr = float(it.get("credits", 0))
             return f"<tr class='slot'><td class='c'></td><td>{esc(it['label'])}{sup}</td><td class='cr'>{cr:g}</td></tr>", cr, notes
+        if "note" in it:
+            return f'<tr class="rownote"><td colspan="3">{esc(it["note"])}</td></tr>', 0.0, notes
+        if "heading" in it:
+            return f'<tr class="rowhead"><td colspan="3">{esc(it["heading"])}</td></tr>', 0.0, notes
         return "", 0.0, notes
 
     terms_html, total, ge_total = [], 0.0, 0.0
@@ -187,10 +195,18 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
             r, cr, notes = item_row(it); rows.append(r); sub += cr
             if 1 in notes:
                 ge += cr
+        if t.get("hours") == 0:  # a list to choose from: FileMaker doesn't count it toward Gen Ed hours either
+            ge = 0.0
         if t.get("ge_hours") is not None:  # FileMaker "Semester Gen Ed OverRide"
             ge = float(t["ge_hours"])
+        if t.get("hours") is not None:  # FileMaker's hours for the semester (0 for lists of electives to choose from)
+            if t["hours"] and abs(float(t["hours"]) - sub) > 0.01:
+                issues.append(("warning", "Semester hours differ", p["code"],
+                               f"{p['title']}, {t['name']}: rows add up to {sub:g} hours; FileMaker's semester total is {float(t['hours']):g}."))
+            sub = float(t["hours"])
         total += sub; ge_total += ge
-        terms_html.append(f'<div class="term"><div class="th"><span>{esc(t["name"])}</span><span>{sub:g} credit hours</span></div><table>{"".join(rows)}</table></div>')
+        hrs = f"<span>{sub:g} credit hours</span>" if sub or t.get("hours") is None else ""
+        terms_html.append(f'<div class="term"><div class="th"><span>{esc(t["name"])}</span>{hrs}</div><table>{"".join(rows)}</table></div>')
     if p.get("stated_total") is not None and abs(p["stated_total"] - total) > 0.01:
         issues.append(("warning", "Program total differs", p["code"], f"{p['title']}: courses add up to {total:g} hours from FileMaker credits; the program says {p['stated_total']:g}."))
     if 1 in used and p.get("gened_hours") is not None and abs(float(p["gened_hours"]) - ge_total) > 0.01:
@@ -232,7 +248,7 @@ def render_program(p: dict, by_code: dict[str, Course], issues: list, registry: 
     return (f'<section class="program" id="{pid}">'
             f'<div class="kicker">{esc(p["award"])}{(" · " + esc((registry or {}).get(p["code"].split()[-1], {}).get("meta_major", ""))) if (registry or {}).get(p["code"].split()[-1], {}).get("meta_major") else ""}</div><h2>{esc(p["title"])}</h2>'
             f'<div class="meta"><span class="code">{esc(p["code"])}</span><span class="camp" aria-label="Offered at {esc(offered)}">{camp}</span><span>{esc(offered)}</span></div>'
-            f'<p class="desc">{esc(p.get("description", ""))}</p>'
+            f'<p class="desc">{p.get("description_html") or esc(p.get("description", ""))}</p>'
             f'<div class="terms">{"".join(terms_html)}</div>'
             f'<div class="total"><span>Total credit hours</span><b>{total:g}</b></div>'
             f'{f"<ul class=notes>{notes_html}</ul>" if notes else ""}{opts}</section>'), total
@@ -324,7 +340,7 @@ def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, lo
             old_p = typed.get(fp["code"], {})
             fp["group"] = fp.get("group") or old_p.get("group", "")
             for k in ("option_groups", "footnotes"):
-                if k in old_p and k not in fp:
+                if k in old_p and k not in fp and "_fm_id" not in fp:  # the three-file export carries its own lists and notes
                     fp[k] = old_p[k]
             typed[fp["code"]] = fp
         programs = list(typed.values())

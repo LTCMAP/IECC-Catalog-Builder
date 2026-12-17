@@ -95,6 +95,8 @@ AWARD = {"Transfer": "Associate in Arts/Science", "Degree": "Associate in Applie
 
 def load(path: Path, config_dir: Path) -> tuple[list[dict], list[tuple]]:
     """Programs from the export, and issues about the export itself."""
+    if Path(path).is_dir():  # a folder with PRGM.mer, PRGS.mer and PRGC.mer
+        return load_mer(Path(path))
     fm = field_map(config_dir)
     rows = _rows(path)
     issues = []
@@ -166,3 +168,138 @@ def load(path: Path, config_dir: Path) -> tuple[list[dict], list[tuple]]:
             t.pop("_order")
             p["terms"].append(t)
     return list(progs.values()), issues
+
+
+# ------------------------------------------------------------------ three-file export (PRGM.mer, PRGS.mer, PRGC.mer)
+# FileMaker "Merge" exports: comma-separated with a header row, one file per table.
+#   PRGM  one row per program            PRGM_ID, PRGM_CODE, PRGM_TITLE, PRGM_CURRICULUM, PRGM_DESC, PRGM_STATUS, PGRM_COLL_*, PRGM_FOOTNOTES
+#   PRGS  one row per semester/group     PRGS_ID, PRGS_PRGM_ID, PRGS_ORDER, PRGS_TITLE, PRGS_CREDIT_HOURS, PRGS_CREDIT_HOURS_TOTAL
+#   PRGC  one row per course row         PRGC_PRGS_ID, PRGC_ORDER, PRGC_CODE, PRGC_TITLE, PRGC_CREDIT_HOURS, PRGC_OR, PRGC_NOTES_DISPLAY
+COURSE_CODE = re.compile(r"^[A-Z]{2,5} \d{4}[A-Z]?$")
+TRANSFER_DEGREES = {"D100", "D110", "D111", "D595", "C596"}
+
+
+def _mer(path: Path) -> list[dict]:
+    import csv
+    raw = path.read_bytes()
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:  # FileMaker on Windows saves merge files as Windows-1252
+        text = raw.decode("cp1252", errors="replace")
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    rows = [r for r in csv.reader(text.split("\n")) if r]
+    return [dict(zip(rows[0], (v.replace("\x0b", "\n").strip() for v in r))) for r in rows[1:]]
+
+
+def find_mer(folder: Path) -> dict:
+    out = {}
+    for f in sorted(folder.iterdir()):
+        m = re.search(r"(PRGM|PRGS|PRGC)\.(mer|csv)$", f.name, re.I)
+        if m:
+            out[m.group(1).upper()] = f
+    return out
+
+
+def _desc_html(s: str) -> str:
+    """PRGM_DESC is HTML typed for the website: keep paragraphs and bold, drop the rest."""
+    import html as _h
+    s = re.sub(r"^\s*(<br\s*/?>\s*)*<strong>\s*Program (Overview|Review):?\s*</strong>:?\s*(<br\s*/?>\s*)*", "", s.replace("\n", " "), flags=re.I)
+    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
+    s = re.sub(r"<(/?)strong>", lambda m: f"\x01{m.group(1)}b\x02", s, flags=re.I)
+    s = _h.escape(_h.unescape(re.sub(r"<[^>]+>", "", s)), quote=False).replace("\x01", "<").replace("\x02", ">")
+    s = re.sub(r"<b>([^<]*)$", r"\1", s)  # a bold that was never closed
+    paras = [re.sub(r"[ \t]+", " ", p).strip() for p in re.split(r"\n\s*\n", s)]
+    return "<br><br>".join(p.replace("\n", "<br>") for p in paras if p)
+
+
+def load_mer(folder: Path) -> tuple[list[dict], list[tuple]]:
+    files, issues = find_mer(folder), []
+    lack = [k for k in ("PRGM", "PRGS", "PRGC") if k not in files]
+    if lack:
+        return [], [("error", "Program export files not found", folder.name, f"{folder} has no {', '.join(k + '.mer' for k in lack)}.")]
+    M, S, C = (_mer(files[k]) for k in ("PRGM", "PRGS", "PRGC"))
+    sems: dict[str, list] = {}
+    for s in S:
+        if s.get("PRGS_ID"):
+            sems.setdefault(s["PRGS_PRGM_ID"], []).append(s)
+    rows: dict[str, list] = {}
+    for c in C:
+        rows.setdefault(c["PRGC_PRGS_ID"], []).append(c)
+    order = lambda r, k: (_num(r.get(k, "")) if _num(r.get(k, "")) is not None else 1e9)
+    progs = []
+    for m in M:
+        num = m["PRGM_CODE"]
+        if m.get("PRGM_STATUS", "Y").upper() != "Y" or not m.get("PRGM_TITLE"):
+            continue
+        tm = re.search(r"\(([A-Z0-9]+)\)\s*$", m["PRGM_TITLE"])
+        prefix = (tm.group(1) if tm else m.get("PRGM_CURRICULUM", "").strip("() "))
+        title = re.sub(r"\s*\([A-Z0-9]+\)\s*$", "", m["PRGM_TITLE"]).replace(" | ", "/").strip()
+        typ = "Transfer" if num.startswith("T") or num in TRANSFER_DEGREES else "Degree" if num.startswith("D") else "Certificate"
+        foot, ge = {}, None
+        for n, text in re.findall(r"(?:^|\n)\s*(\d+)\s+(.*)", m.get("PRGM_FOOTNOTES", "")):
+            g = re.match(r"General Education Hours \(([\d.]+)\)", text)
+            if n == "1" and g:
+                ge = float(g.group(1))
+            else:
+                foot[n] = text.strip()
+        p = {"title": title, "code": f"{prefix} {num}".strip(), "type": typ,
+             "award": "Certificate" if num.startswith("C") else title if typ == "Transfer" and num.startswith("D") else
+                      "Transfer Pathway" if typ == "Transfer" else "Associate in Applied Science",
+             "group": "transfer" if typ == "Transfer" else "",
+             "campuses": [c for c in ("FCC", "LTC", "OCC", "WVC") if m.get(f"PGRM_COLL_{c}") == "1"],
+             "description": re.sub(r"<[^>]+>", "", _desc_html(m.get("PRGM_DESC", "")).replace("<br><br>", "\n\n").replace("<br>", "\n")),
+             "description_html": _desc_html(m.get("PRGM_DESC", "")),
+             "gened_hours": ge, "footnotes_numbered": foot, "terms": [], "_source": "FileMaker program export", "_fm_id": m["PRGM_ID"]}
+        for s in sorted(sems.get(m["PRGM_ID"], []), key=lambda r: order(r, "PRGS_ORDER")):
+            if p.get("stated_total") is None and _num(s.get("PRGS_CREDIT_HOURS_TOTAL", "")) is not None:
+                p["stated_total"] = _num(s["PRGS_CREDIT_HOURS_TOTAL"])
+            t = {"name": s["PRGS_TITLE"].strip() or "Courses", "items": []}
+            if _num(s.get("PRGS_CREDIT_HOURS", "")) is not None:
+                t["hours"] = _num(s["PRGS_CREDIT_HOURS"])
+            pending: list[dict] = []  # rows marked OR: alternatives to the row after them
+            for c in sorted(rows.get(s["PRGS_ID"], []), key=lambda r: order(r, "PRGC_ORDER")):
+                code = re.sub(r"\s+", " ", c["PRGC_CODE"]).strip()
+                text, cr, notes = c["PRGC_TITLE"].strip(), _num(c["PRGC_CREDIT_HOURS"]), _notes(c.get("PRGC_NOTES_DISPLAY", ""))
+                if not code and not text:
+                    continue
+                if COURSE_CODE.match(code):
+                    it = {"course": code, "fm_title": text}
+                    if cr is not None:
+                        it["hours"] = cr
+                    else:
+                        it["count"] = False  # no hours on the row: one choice in a list, not added to the total
+                elif "NOTE" in code.upper():
+                    it = {"note": text}
+                elif code.endswith(":") and not text:
+                    it = {"heading": code.rstrip(":").strip().title() if code.isupper() else code.rstrip(":").strip()}
+                else:
+                    label = text or code
+                    if code.endswith(":") and text:
+                        label = f"{code} {text}"
+                    it = {"label": re.sub(r"\s+", " ", label), "credits": cr or 0.0}
+                if notes:
+                    it["notes"] = notes
+                if c.get("PRGC_OR", "").upper() == "YES" and ("course" in it or "label" in it):
+                    pending.append(it)
+                    continue
+                if pending and ("course" in it or "label" in it):
+                    alts = pending + [it]; pending = []
+                    hrs = next((a.get("hours", a.get("credits")) for a in alts if a.get("hours", a.get("credits"))), None)
+                    merged_notes = sorted({n for a in alts for n in a.get("notes", [])})
+                    if all("course" in a for a in alts):
+                        it = {"any": [a["course"] for a in alts]}
+                        if hrs is not None:
+                            it["hours"] = hrs
+                    else:
+                        it = {"label": " or ".join(a.get("course") or a["label"] for a in alts), "credits": hrs or 0.0}
+                    if merged_notes:
+                        it["notes"] = merged_notes
+                t["items"].append(it)
+            t["items"].extend(pending)
+            if t["items"]:
+                p["terms"].append(t)
+        if not p["terms"]:
+            issues.append(("warning", "Program has no course rows", p["code"], f"{title} is active in FileMaker but has no semesters or courses in the export."))
+            continue
+        progs.append(p)
+    return progs, issues

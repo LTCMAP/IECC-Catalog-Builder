@@ -290,3 +290,4 @@ h2 .share,h3 .share{position:relative;top:-2px}
 @media (max-width:700px){.prog-hero{padding:24px 20px 22px}.prog-about,.prog-more{padding:20px}.prog-hero .stats div{min-width:0;flex:1 1 40%}}
 @media print{.prog-hero{background:none;color:var(--ink);border:1px solid var(--rule)}.prog-hero *{color:var(--ink)!important}.prog-hero .actions,.prog-more,.crumbs{display:none}}
 .prog-hero .camp i:not(.on){display:none}
+.program .term tr.rownote td{font:14px/1.45 var(--sans);color:var(--muted);background:var(--bg)}.program .term tr.rowhead td{font:600 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);background:var(--teal-tint)}
