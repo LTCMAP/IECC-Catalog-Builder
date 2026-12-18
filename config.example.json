@@ -6,5 +6,6 @@
   "site": "..\\site",
   "site_url": "",
   "preview": true,
-  "sample_prefixes": "ACC,LSC,WEL"
+  "sample_prefixes": "ACC,LSC,WEL",
+  "indesign_template": ""
 }

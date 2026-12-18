@@ -345,6 +345,7 @@ def build_book_html(courses: list[Course], prefixes: dict, content_dir: Path, lo
             typed[fp["code"]] = fp
         programs = list(typed.values())
         stats["issues"].extend(fm_issues)
+    stats["parts"]["programs"] = programs  # for the InDesign template fill
     _reg = content_dir / "programs" / "program-registry.csv"
     registry_by_code = {}
     if _reg.exists():

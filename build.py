@@ -40,7 +40,7 @@ def main() -> int:
     cfg_path = APP_DIR / "config.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig")) if cfg_path.exists() else {}
     # relative paths in config.json are relative to the folder that holds the exe / build.py
-    for _k in ("export", "program_export", "out", "content", "site", "marketing_folder", "weasyprint"):
+    for _k in ("export", "program_export", "indesign_template", "out", "content", "site", "marketing_folder", "weasyprint"):
         if cfg.get(_k) and not Path(cfg[_k]).is_absolute() and not str(cfg[_k]).startswith("\\\\"):
             cfg[_k] = str((APP_DIR / cfg[_k]).resolve())
     ap = argparse.ArgumentParser(description="Build IECC catalog outputs from a FileMaker export.")
@@ -60,6 +60,8 @@ def main() -> int:
     ap.add_argument("--preview", action="store_true", default=bool(cfg.get("preview", False)), help="Tell search engines not to index the published site (draft/proofing)")
     ap.add_argument("--marketing-folder", default=cfg.get("marketing_folder"), help="Also copy the IDML, PDF and report here (Marketing's shared folder)")
     ap.add_argument("--no-idml", action="store_true", help="Skip the InDesign IDML of the full catalog")
+    ap.add_argument("--indesign-template", default=cfg.get("indesign_template"),
+                    help="Marketing's InDesign template (.idml saved from their .indd): its course and program pages are filled from FileMaker")
     ap.add_argument("--sample", default=cfg.get("sample_prefixes", "ACC,LSC,WEL"), help="Prefixes for the short sample PDF")
     a = ap.parse_args()
     from catalog_builder import pdfrender
@@ -173,6 +175,22 @@ def main() -> int:
                          fonts=cfg.get("indesign_fonts"))
         idml = res["path"]
         print(f"InDesign IDML: {idml.name} ({res['pages']} pages estimated; run 'Fit catalog pages.jsx' in InDesign to settle page flow)")
+        if a.indesign_template:
+            from catalog_builder.template_fill import fill
+            tpl = Path(a.indesign_template)
+            if not tpl.exists():
+                findings.append(Finding("error", "InDesign template not found", tpl.name, f"{tpl} does not exist."))
+            else:
+                tr = fill(tpl, idml.with_name(idml.stem + "-template.idml"), courses, prefixes, parts.get("programs", []),
+                          parts["cat"].get("note_text"), bool(cfg.get("indesign_keep_template_descriptions")))
+                for code, sid in tr["no_program"]:
+                    findings.append(Finding("warning", "Template program page not in FileMaker", code,
+                                             f"The InDesign template has a program page for {code}, which isn't in the program export; its text was left as it is."))
+                for code, title in tr["no_page"]:
+                    findings.append(Finding("warning", "Program has no page in the InDesign template", code,
+                                             f"{title} ({code}) is in the program export but the InDesign template has no page for it."))
+                print(f"InDesign template filled: {tr['path'].name} ({tr['courses']} courses, {len(tr['filled'])} program pages; "
+                      f"{len(tr['no_page'])} programs without a page, {len(tr['no_program'])} pages without a program)")
 
     # Digital catalog (website) + Drupal feeds
     site_result = None

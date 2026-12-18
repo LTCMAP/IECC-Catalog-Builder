@@ -122,3 +122,8 @@ docs/DRUPAL-SETUP.md           Drupal content types + Feeds mapping
 tools/import_policies.py       rebuild content/policies from the Policy Manual PDFs
 tools/import_source_map.py     first import of the source map from the marked-up draft catalog (Word comments)
 ```
+
+## InDesign template
+
+Point `"indesign_template"` at Marketing's catalog saved as IDML, and each build also writes a copy of their file with
+the course descriptions and program pages filled from FileMaker. See [docs/INDESIGN-TEMPLATE.md](docs/INDESIGN-TEMPLATE.md).
